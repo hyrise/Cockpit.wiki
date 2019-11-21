@@ -1,6 +1,6 @@
 # Highlevel Komponenten Architektur
 
-[[/img/Architektur_v2.pdf|Architektur]]
+[[imgages/Architektur_v2.pdf|Architektur]]
 
 Die Architektur wird iterativ erweitert.
 
