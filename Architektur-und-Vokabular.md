@@ -4,6 +4,12 @@
 
 Die Architektur wird iterativ erweitert.
 
+# Componenten Diagramm 
+
+![Component Diagram](images/Component_Diagram.png)
+
+
+
 
 # Vokabular
 
