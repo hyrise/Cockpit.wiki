@@ -17,3 +17,12 @@ Die Architektur wird iterativ erweitert.
 
 ### Workload
 Eine Multimenge von Queries (inkl. Reihenfolge und Duplikaten), optional auch mit Zeitstempeln
+
+### Workers
+Process listening for jobs in a given queue.
+
+### Task
+A [picklable](https://docs.python.org/3.6/library/pickle.html) function executed by a worker.
+
+### Job
+A container holding data relevant to a task (such as timestamps when it was created, started being executed, finished, whether it was successful or not).
