@@ -12,6 +12,11 @@ Die Architektur wird iterativ erweitert.
 
 ![Component Diagram](images/Class_Diagram_Hyrisecockpit.png)
 
+# Sequence Diagram
+
+![Component Diagram](images/Sequence_Diagram.png)
+
+
 
 # Vokabular
 
