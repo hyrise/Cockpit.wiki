@@ -4,6 +4,10 @@
 
 Die Architektur wird iterativ erweitert.
 
+# Highlevel Overview Backend
+
+![Component Diagram](images/Architecture_Overview.png)
+
 # Componenten Diagramm 
 
 ![Component Diagram](images/Component_Diagram.png)
