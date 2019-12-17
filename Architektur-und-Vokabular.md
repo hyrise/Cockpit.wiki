@@ -8,9 +8,9 @@ Die Architektur wird iterativ erweitert.
 
 ![Component Diagram](images/Component_Diagram.png)
 
-# Sequence Diagram
+# Class Diagram
 
-![Component Diagram](images/Sequence_Diagram.png)
+![Component Diagram](images/Class_Diagram_Hyrisecockpit.png)
 
 
 # Vokabular
