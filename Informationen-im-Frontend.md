@@ -17,20 +17,23 @@
 # Views
 
 ### Zeitlich fortlaufende Metriken (siehe oben)
-*Zwei Darstellungsformen:
+
+* Zwei Darstellungsformen:
     * _Instanzansicht_: Pro Instanz ein Ansicht der wichtigsten Metriken und eine Übersicht der verfügbaren Plugins inkl. Schaltern
     * _Vergleichsansicht_: Metriken mehrerer Instanzen werden in einen Graph geplottet
+
 ### Statische System Views (aktualisiert in gröberen Intervallen) pro Instanz:
-    * _Treemap_
-        * Größe der Tabellen/Spalten
-        * Hover zeigt zusätliche Informationen
-    * _Segmentübersicht_
-        * Heatmap zeigt Zugriffsstatistiken
-    * _“Krügergraph”_
-        * Workload Klassifizierung
-            * Anteil SELECT, UPDATE, DELETE, INSERT Anfragen
-    * _Plugin Decision Log_
-        * Welches Plugin hat welche Entscheidung getroffen?
-            * Inkl. Begründung
-    * _Alert Log_
-    * _Query Log_
+
+* _Treemap_
+    * Größe der Tabellen/Spalten
+    * Hover zeigt zusätliche Informationen
+* _Segmentübersicht_
+    * Heatmap zeigt Zugriffsstatistiken
+* _“Krügergraph”_
+    * Workload Klassifizierung
+        * Anteil SELECT, UPDATE, DELETE, INSERT Anfragen
+* _Plugin Decision Log_
+    * Welches Plugin hat welche Entscheidung getroffen?
+        * Inkl. Begründung
+* _Alert Log_
+* _Query Log_
