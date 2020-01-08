@@ -15,10 +15,10 @@
 
 
 # Views
-* Zeitlich fortlaufende Metriken (siehe oben). Zwei Darstellungsformen:
+* **Zeitlich fortlaufende Metriken** (siehe oben). Zwei Darstellungsformen:
     * _Instanzansicht_: Pro Instanz ein Ansicht der wichtigsten Metriken und eine Übersicht der verfügbaren Plugins inkl. Schaltern
     * _Vergleichsansicht_: Metriken mehrerer Instanzen werden in einen Graph geplottet
-* Eher statische “System Views” (aktualisiert in gröberen Intervallen) pro Instanz:
+* **Eher statische “System Views”** (aktualisiert in gröberen Intervallen) pro Instanz:
     * _Treemap_
         * Größe der Tabellen/Spalten
         * Hover zeigt zusätliche Informationen
