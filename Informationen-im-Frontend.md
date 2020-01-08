@@ -19,7 +19,7 @@
 ### Zeitlich fortlaufende Metriken (siehe oben)
 
 * **Zwei Darstellungsformen**:
-    * Instanzansicht_: Pro Instanz ein Ansicht der wichtigsten Metriken und eine Übersicht der verfügbaren Plugins inkl. Schaltern
+    * _Instanzansicht_: Pro Instanz ein Ansicht der wichtigsten Metriken und eine Übersicht der verfügbaren Plugins inkl. Schaltern
     * _Vergleichsansicht_: Metriken mehrerer Instanzen werden in einen Graph geplottet
 
 ### Statische System Views (aktualisiert in gröberen Intervallen) pro Instanz:
