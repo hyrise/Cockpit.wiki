@@ -23,7 +23,7 @@ Die Architektur wird iterativ erweitert.
 
 # Sequence Diagram workload generator
 
-![Component Diagram](images/Sequence_Diagram_workload_reader.png)
+![Component Diagram](images/Sequence_Diagram_workload_generator.png)
 
 # Vokabular
 
