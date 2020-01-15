@@ -16,11 +16,14 @@ Die Architektur wird iterativ erweitert.
 
 ![Component Diagram](images/Class_Diagram_Hyrisecockpit.png)
 
-# Sequence Diagram
+# Sequence Diagram database manager
 
 ![Component Diagram](images/Sequence_Diagram.png)
 
 
+# Sequence Diagram workload generator
+
+![Component Diagram](images/Sequence_Diagram_workload_reader.png)
 
 # Vokabular
 
