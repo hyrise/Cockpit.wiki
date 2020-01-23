@@ -1,5 +1,4 @@
 # Metriken in Relation zu fortschreitender Zeit
-
 * Auf Workload Basis
   * Durchsatz
   * Latenz
@@ -12,24 +11,13 @@
   * CPU
   * RAM Auslastung
 * Events im Graphen markieren Systemänderung (Automatisches Tuning)
-
-
-# Views
-
-### Zeitlich fortlaufende Metriken (siehe oben)
-
-* **Zwei Darstellungsformen**:
-    * _Instanzansicht_: Pro Instanz ein Ansicht der wichtigsten Metriken und eine Übersicht der verfügbaren Plugins inkl. Schaltern
-    * _Vergleichsansicht_: Metriken mehrerer Instanzen werden in einen Graph geplottet
-
-### Statische System Views (aktualisiert in gröberen Intervallen) pro Instanz:
-
+# Statische System Graphen (aktualisiert in gröberen Intervallen)
 * Treemap
     * Größe der Tabellen/Spalten
     * Hover zeigt zusätliche Informationen
 * Segmentübersicht
     * Heatmap zeigt Zugriffsstatistiken
-* “Krügergraph”
+* "Krügergraph"
     * Workload Klassifizierung
         * Anteil SELECT, UPDATE, DELETE, INSERT Anfragen
 * Plugin Decision Log
@@ -37,3 +25,9 @@
         * Inkl. Begründung
 * Alert Log
 * Query Log
+
+# Views (am besten links direkt anklickbar)
+
+    * _Multi-Instanz-Ansicht_: Pro Instanz eine Spalte, dort sind als Standard zwei Graphen angezeigt (z.B. Latenz und CPU). Graphen werden über alle angezeigten Instanzen synchronisiert (d.h. gleiche Y-Achse). Unter en zeitlich fortlaufden Graphen gibt es System Views wie z.B. eine TreeMap zum Speicherverbrauch. Evtl. ist eine direkte Einstellung der Plugins am Ende einer jeden Instanzspalte möglich.
+    * _Vergleichsansicht_: Mehrerer Instanzen werden in einen Graph zusammen angezeigt. Angezeigte Graphen umfassen z.B. CPU, RAM-Auslastung, Latenz, etc. Es wird zu einem späteren Zeitpunkt möglich sein, die angezeigten Werte zu filtern.
+    * _Workloadansicht_: Übersicht relevanter Sichten auf den aktuell anliegenden Workload. Z.B. Krüger-Graph, Liste teurer Queries (kann gefiltert werden, z.B. nach Instanz), etc.
