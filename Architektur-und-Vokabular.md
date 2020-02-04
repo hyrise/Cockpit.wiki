@@ -16,14 +16,24 @@ Die Architektur wird iterativ erweitert.
 
 ![Component Diagram](images/Class_Diagram_Hyrisecockpit.png)
 
-# Sequence Diagram database manager
+# Add Database
 
-![Component Diagram](images/Sequence_Diagram.png)
+![Component Diagram](images/Sequence_Diagram_Add_Database.png)
 
 
-# Sequence Diagram workload generator
+# Workload execution
+## High-Level Overview
 
-![Component Diagram](images/Sequence_Diagram_WorkloadGenerator.png)
+![Component Diagram](images/Sequence_Diagram_high_level_overvie_workload_execution.png)
+
+### Manager Side 
+
+![Component Diagram](images/Sequence_Diagram_workload_execution_manager_side.png)
+
+### Generator Side
+
+![Component Diagram](images/Sequence_Diagram_workload_execution_generator_side.png)
+
 
 # Vokabular
 
