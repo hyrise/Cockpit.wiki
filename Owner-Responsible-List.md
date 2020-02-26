@@ -13,6 +13,11 @@
 
 | Topic/ Component        | Owner             | Responsible       |
 |-------------------------|-------------------|-------------------|
+
+| API-Design            | @fabianhe         |                   |
+| Backend            | @fabianhe         |                   | 
+
+| Backend Documentation      | @fabianhe         | @cH3n7i               | 
 | Dependencies            | @fabianhe         |                   |
 | Performance Engineering | @PeterTsayun      |                   |
 | Database Manager        | @caterinamandel98 |                   |
@@ -39,7 +44,7 @@
 |-------------------------|-------------------|-------------------|
 | DevOps                  | @cH3n7i           | @caterinamandel   |
 | Docker                  | @cH3n7i           |                   |
-| Repo + Documentation    |                   | @cH3n7i           |
+| Repo + Documentation    | @cH3n7i                | @fabianhe           |
 | Unix                    | @cH3n7i           |                   |
 
 ### Want to do 
@@ -50,6 +55,4 @@
 
 
 ### Looking for Owner
-Backend.app
-Backend Documentation
 Frontend Documentation
