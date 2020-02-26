@@ -2,13 +2,13 @@
 
 | Topic/ Component        | Owner             | Responsible       |
 |-------------------------|-------------------|-------------------|
-| API-Design              | [@fabianhe](https://github.com/fabianhe) | |
-| Backend.app             | [@fabianhe](https://github.com/fabianhe) | | 
+| API-Design              | [@fabianhe](https://github.com/fabianhe) | [@caterinamandel98](https://github.com/caterinamandel98) 
+| Backend.app             | [@fabianhe](https://github.com/fabianhe) | [@caterinamandel98](https://github.com/caterinamandel98) 
 | Documentation           | [@fabianhe](https://github.com/fabianhe) | [@cH3n7i](https://github.com/cH3n7i)           | 
 | Dependencies            | [@fabianhe](https://github.com/fabianhe) | |
 | Performance Engineering | [@PeterTsayun](https://github.com/PeterTsayun) | |
 | Database Manager        | [@caterinamandel98](https://github.com/caterinamandel98) | |
-| Database Monitoring     |                   | [@caterinamandel98](https://github.com/caterinamandel98) |
+| Database Monitoring     | [@caterinamandel98](https://github.com/caterinamandel98)                  |  |
 | Infrastructure          | [@cH3n7i](https://github.com/cH3n7i) | |
 | InfluxDB                | [@PeterTsayun](https://github.com/PeterTsayun) | |
 | Multithreading          | [@Alexander-Dubrawski](https://github.com/Alexander-Dubrawski) | | 
