@@ -33,7 +33,8 @@
 | CI/CD                   | [@fabianhe](https://github.com/fabianhe) | [@cH3n7i](https://github.com/cH3n7i) |
 | DevOps                  | [@cH3n7i](https://github.com/cH3n7i) | [@caterinamandel98](https://github.com/caterinamandel98)|
 | Docker                  | [@cH3n7i](https://github.com/cH3n7i) | |
-| Repo + Documentation    | [@cH3n7i](https://github.com/cH3n7i) | [@fabianhe](https://github.com/fabianhe)         |
+| PR                      | [@caterinamandel98](https://github.com/caterinamandel98) | |
+| Repo Documentation      | [@cH3n7i](https://github.com/cH3n7i) | [@fabianhe](https://github.com/fabianhe)         |
 | Unix                    | [@cH3n7i](https://github.com/cH3n7i) | |
 
 ### Want to do 
