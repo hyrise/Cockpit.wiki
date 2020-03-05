@@ -6,7 +6,7 @@
     1. TPC-H Benchmark starten
 1. Vergleichsansicht (heißt das jetzt noch so? Die Ansicht, wo zwei Systeme nebeneinander sind) öffnen 
     1. Über die verschiedenen Metriken scrollen, Performance sollte gleich sein
-    1. Treemap kommentieren
+    1. Treemap kommentieren, alle Spalten sind komplett dictionary-encoded
     1. Access-Map kommentieren, Hinweis, dass einige Spalten gar nicht angefasst werden
 1. Workload-Ansicht öffnen
     1. Tabelle der teuersten Queries kurz kommentieren
