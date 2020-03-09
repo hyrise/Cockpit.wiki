@@ -7,8 +7,8 @@
 | Documentation           | [@fabianhe](https://github.com/fabianhe) | [@cH3n7i](https://github.com/cH3n7i)           | 
 | Dependencies            | [@fabianhe](https://github.com/fabianhe) | |
 | Performance Engineering | [@PeterTsayun](https://github.com/PeterTsayun) | |
-| Database Manager        | [@caterinamandel98](https://github.com/caterinamandel98) | |
-| Database Monitoring     | [@caterinamandel98](https://github.com/caterinamandel98)                  |  |
+| Database Manager        | [@caterinamandel98](https://github.com/caterinamandel98) | [@fabianhe](https://github.com/fabianhe) |
+| Database Monitoring     | [@caterinamandel98](https://github.com/caterinamandel98) | [@fabianhe](https://github.com/fabianhe) |
 | Infrastructure          | [@cH3n7i](https://github.com/cH3n7i) | |
 | InfluxDB                | [@PeterTsayun](https://github.com/PeterTsayun) | |
 | Multithreading          | [@Alexander-Dubrawski](https://github.com/Alexander-Dubrawski) | | 
@@ -32,10 +32,10 @@
 |-------------------------|-------------------|-------------------|
 | CI/CD                   | [@fabianhe](https://github.com/fabianhe) | [@cH3n7i](https://github.com/cH3n7i) |
 | DevOps                  | [@cH3n7i](https://github.com/cH3n7i) | [@caterinamandel98](https://github.com/caterinamandel98)|
-| Docker                  | [@cH3n7i](https://github.com/cH3n7i) | |
+| Docker                  | [@cH3n7i](https://github.com/cH3n7i) | [@fabianhe](https://github.com/fabianhe) |
 | PR                      | [@caterinamandel98](https://github.com/caterinamandel98) | |
 | Repo Documentation      | [@cH3n7i](https://github.com/cH3n7i) | [@fabianhe](https://github.com/fabianhe)         |
-| Unix                    | [@cH3n7i](https://github.com/cH3n7i) | |
+| Unix                    | [@cH3n7i](https://github.com/cH3n7i) | [@fabianhe](https://github.com/fabianhe) |
 
 ### Want to do 
 
