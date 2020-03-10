@@ -12,6 +12,7 @@
 | Infrastructure          | [@cH3n7i](https://github.com/cH3n7i) | |
 | InfluxDB                | [@PeterTsayun](https://github.com/PeterTsayun) | |
 | Multithreading          | [@Alexander-Dubrawski](https://github.com/Alexander-Dubrawski) | | 
+| Responsiveness          | [@Alexander-Dubrawski](https://github.com/Alexander-Dubrawski) | | 
 | Workload Generation     | [@PeterTsayun](https://github.com/PeterTsayun) | |
 
 ### Frontend
