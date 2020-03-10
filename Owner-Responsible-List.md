@@ -1,6 +1,6 @@
 ### Backend
 
-| Topic/ Component        | Owner             | Responsible       |
+| Topic/ Component        | Owner             | Backup Owner       |
 |-------------------------|-------------------|-------------------|
 | API-Design              | [@fabianhe](https://github.com/fabianhe) | [@caterinamandel98](https://github.com/caterinamandel98) 
 | Backend.app             | [@fabianhe](https://github.com/fabianhe) | [@caterinamandel98](https://github.com/caterinamandel98) 
@@ -16,7 +16,7 @@
 
 ### Frontend
 
-| Topic/ Component | Owner             | Responsible       |
+| Topic/ Component | Owner             | Backup Owner       |
 |------------------|-------------------|-------------------|
 | Architecture     | [@schTi](https://github.com/schTi) | [@MaxSchneider1337](https://github.com/MaxSchneider1337) |
 | Design           | [@monasobh](https://github.com/monasobh) | [@kathwill](https://github.com/kathwill)         | 
@@ -28,7 +28,7 @@
 
 ### Misc
 
-| Topic/ Component        | Owner             | Responsible       |
+| Topic/ Component        | Owner             | Backup Owner       |
 |-------------------------|-------------------|-------------------|
 | CI/CD                   | [@fabianhe](https://github.com/fabianhe) | [@cH3n7i](https://github.com/cH3n7i) |
 | DevOps                  | [@cH3n7i](https://github.com/cH3n7i) | [@caterinamandel98](https://github.com/caterinamandel98)|
