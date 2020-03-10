@@ -30,7 +30,7 @@
     1. TPC-DS starten
 1. Vergleichsansicht öffnen
     1. keine Überraschungen
-1. Cluste Plugin anschalten
+1. Cluster Plugin anschalten
     1. Performance wird besser
 1. Plugin Log öffnen
     1. Nachrichten kommentieren
