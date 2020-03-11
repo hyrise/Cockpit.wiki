@@ -21,10 +21,12 @@
 |------------------|-------------------|-------------------|
 | Architecture     | [@schTi](https://github.com/schTi) | [@MaxSchneider1337](https://github.com/MaxSchneider1337) |
 | Design           | [@monasobh](https://github.com/monasobh) | [@kathwill](https://github.com/kathwill)         | 
+| User Experience  | [@kathwill](https://github.com/kathwill) | [@monasobh](https://github.com/monasobh), [@cH3n7i](https://github.com/cH3n7i)|
 | Plotting         | [@schTi](https://github.com/schTi) | [@MaxSchneider1337](https://github.com/MaxSchneider1337) |
 | Performance      | [@MaxSchneider1337](https://github.com/MaxSchneider1337) | [@schTi](https://github.com/schTi) |
 | Code QA          | [@MaxSchneider1337](https://github.com/MaxSchneider1337) | [@schTi](https://github.com/schTi) |
-| UI/UX            | [@kathwill](https://github.com/kathwill) | [@cH3n7i](https://github.com/cH3n7i), [@monasobh](https://github.com/monasobh)|
+| Workload Generation |  [@kathwill](https://github.com/kathwill), [@monasobh](https://github.com/monasobh)
+
 
 
 ### Misc
