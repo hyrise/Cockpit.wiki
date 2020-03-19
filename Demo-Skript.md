@@ -27,7 +27,8 @@
     1. Performance bricht leicht ein
 1. Plugin Log öffnen
     1. Nachrichten kommentieren
-1. Alles weitere lassen wir vermutlich weg: Workload-Steuerung öffnen
+1. **Alles Folgende lassen wir vermutlich weg**
+1. Workload-Steuerung öffnen
     1. TPC-H stoppen
     1. TPC-DS starten
 1. Vergleichsansicht öffnen
