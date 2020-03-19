@@ -15,17 +15,19 @@
     1. Queries per Second hochdrehen
 1. Vergleichsansicht öffnen
     1. Veränderung (mind. Durchsatz) sollte sichtbar werden
-1. Compression Plugin (I) anschalten
+1. Compression Plugin anschalten
+    1. Nicht passiert
+1. Compression Plugin Setting verändern -> Memory Budget senken
     1. Nur ungenutzte Daten werden stark (LZ4) komprimiert
     1. Treemap ändert sich
     1. Performance identisch
-1. Compression Plugin (II) anschalten
+1. Compression Plugin Setting verändern -> Memory Budget weiter senken
     1. Bestimmte Daten werden ein bisschen stärker komprimiert
     1. Treemap verändert sich
     1. Performance bricht leicht ein
 1. Plugin Log öffnen
     1. Nachrichten kommentieren
-1. Workload-Steuerung öffnen
+1. Alles weitere lassen wir vermutlich weg: Workload-Steuerung öffnen
     1. TPC-H stoppen
     1. TPC-DS starten
 1. Vergleichsansicht öffnen
