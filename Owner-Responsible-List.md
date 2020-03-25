@@ -2,13 +2,14 @@
 
 | Topic/ Component        | Owner             | Backup Owner       |
 |-------------------------|-------------------|-------------------|
+| Documentation           | [@fabianhe](https://github.com/fabianhe) | [@cH3n7i](https://github.com/cH3n7i)           |
+| Dependencies            | [@fabianhe](https://github.com/fabianhe) | |
+| IPC | [@fabianhe](https://github.com/fabianhe) | | 
 | API-Design              | [@fabianhe](https://github.com/fabianhe) | [@caterinamandel98](https://github.com/caterinamandel98) 
 | Backend.app             | [@fabianhe](https://github.com/fabianhe) | [@caterinamandel98](https://github.com/caterinamandel98) 
-| Documentation           | [@fabianhe](https://github.com/fabianhe) | [@cH3n7i](https://github.com/cH3n7i)           | 
-| Dependencies            | [@fabianhe](https://github.com/fabianhe) | |
-| Performance Engineering | [@PeterTsayun](https://github.com/PeterTsayun) | |
 | Database Manager        | [@caterinamandel98](https://github.com/caterinamandel98) | [@fabianhe](https://github.com/fabianhe) |
 | Database Monitoring     | [@caterinamandel98](https://github.com/caterinamandel98) | [@fabianhe](https://github.com/fabianhe) |
+| Performance Engineering | [@PeterTsayun](https://github.com/PeterTsayun) | |
 | Infrastructure          | [@cH3n7i](https://github.com/cH3n7i) | |
 | InfluxDB                | [@PeterTsayun](https://github.com/PeterTsayun) | |
 | Multithreading          | [@Alexander-Dubrawski](https://github.com/Alexander-Dubrawski) | | 
@@ -34,11 +35,11 @@
 | Topic/ Component        | Owner             | Backup Owner       |
 |-------------------------|-------------------|-------------------|
 | CI/CD                   | [@fabianhe](https://github.com/fabianhe) | [@cH3n7i](https://github.com/cH3n7i) |
-| DevOps                  | [@cH3n7i](https://github.com/cH3n7i) | [@caterinamandel98](https://github.com/caterinamandel98)|
 | Docker                  | [@cH3n7i](https://github.com/cH3n7i) | [@fabianhe](https://github.com/fabianhe) |
-| PR                      | [@caterinamandel98](https://github.com/caterinamandel98) | |
-| Repo Documentation      | [@cH3n7i](https://github.com/cH3n7i) | [@fabianhe](https://github.com/fabianhe)         |
 | Unix                    | [@cH3n7i](https://github.com/cH3n7i) | [@fabianhe](https://github.com/fabianhe) |
+| Repo Documentation      | [@cH3n7i](https://github.com/cH3n7i) | [@fabianhe](https://github.com/fabianhe)         |
+| DevOps                  | [@cH3n7i](https://github.com/cH3n7i) | [@caterinamandel98](https://github.com/caterinamandel98)|
+| PR                      | [@caterinamandel98](https://github.com/caterinamandel98) | |
 
 ### Want to do 
 
@@ -48,5 +49,4 @@
 
 
 ### Looking for Owner
-* Backend IPC
 * Frontend Documentation
