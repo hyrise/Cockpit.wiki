@@ -27,6 +27,7 @@
 | Performance      | [@MaxSchneider1337](https://github.com/MaxSchneider1337) | [@schTi](https://github.com/schTi) |
 | Code QA          | [@MaxSchneider1337](https://github.com/MaxSchneider1337) | [@schTi](https://github.com/schTi) |
 | Workload Generation |  [@kathwill](https://github.com/kathwill), [@monasobh](https://github.com/monasobh)
+| Testing |  [@schTi](https://github.com/schTi) |
 
 
 
