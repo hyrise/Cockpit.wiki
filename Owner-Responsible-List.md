@@ -14,7 +14,7 @@
 | InfluxDB                | [@PeterTsayun](https://github.com/PeterTsayun) | |
 | Multithreading          | [@Alexander-Dubrawski](https://github.com/Alexander-Dubrawski) | | 
 | Responsiveness          | [@Alexander-Dubrawski](https://github.com/Alexander-Dubrawski) | | 
-| Workload Generation     | [@PeterTsayun](https://github.com/PeterTsayun) | |
+| Workload Generation     | [@PeterTsayun](https://github.com/PeterTsayun) | [@fabianhe](https://github.com/fabianhe) |
 
 ### Frontend
 
