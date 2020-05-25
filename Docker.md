@@ -2,12 +2,11 @@ Docker can be used to quickly setup the whole Cockpit or to run a local developm
 All components are available as Docker images:
 
 The necessary Docker-Images are prepared and available from public Docker-Repositories.
-[CockpitFrontend](https://hub.docker.com/r/udopigorsch/cockpit-frontend)
-[Cockpit-Backend](https://hub.docker.com/r/udopigorsch/cockpit-backend)
-[Cockpit-Generator](https://hub.docker.com/r/udopigorsch/cockpit-generator)
-[Cockpit-Manager](https://hub.docker.com/r/udopigorsch/cockpit-manager)
-[Hyrise](https://hub.docker.com/r/udopigorsch/hyrise)
-
+* [CockpitFrontend](https://hub.docker.com/r/udopigorsch/cockpit-frontend)
+* [Cockpit-Backend](https://hub.docker.com/r/udopigorsch/cockpit-backend)
+* [Cockpit-Generator](https://hub.docker.com/r/udopigorsch/cockpit-generator)
+* [Cockpit-Manager](https://hub.docker.com/r/udopigorsch/cockpit-manager)
+* [Hyrise](https://hub.docker.com/r/udopigorsch/hyrise)
 
 # Quick Setup
 1. Install Docker and Docker-Compose
