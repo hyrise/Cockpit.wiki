@@ -15,13 +15,9 @@ The necessary Docker-Images are prepared and available from public Docker-Reposi
 * [Docker Install documentation](https://docs.docker.com/install/)
 * [Docker-Compose Install documentation ](https://docs.docker.com/compose/install/)
 
-2. Open `./hyrisecockpit/frontend/config.ts` and change `const backendURL` to look like this:
-
-`const backendUrl = "http://127.0.0.1:8000/";`
-
-3. Bring up your stack
+2. Bring up your stack
 `docker-compose -f docker-compose.deployment.yml up -d`
 
-4. Open the Admin UI
+3. Open the Admin UI
 When your docker container are running, you can connect to it on port `5000` for the admin interface.
 [http://127.0.0.1:8000](http://127.0.0.1:8000)
