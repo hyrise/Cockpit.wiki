@@ -20,4 +20,4 @@ The necessary Docker-Images are prepared and available from public Docker-Reposi
 
 3. Open the Admin UI
 When your docker container are running, you can connect to it on port `5000` for the admin interface.
-[http://127.0.0.1:8000](http://127.0.0.1:8000)
+[http://127.0.0.1:5000](http://127.0.0.1:5000)
