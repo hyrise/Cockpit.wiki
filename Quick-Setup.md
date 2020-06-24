@@ -11,8 +11,8 @@
 
 3. Open the Admin UI
 
-    When your docker container is running, you can connect to it on port `5000` for the admin interface.  
-    [http://127.0.0.1:5000](http://127.0.0.1:5000)
+    When your docker container is running, you can connect to it for the admin interface.  
+    [http://127.0.0.1](http://127.0.0.1)
 
 ---
 
