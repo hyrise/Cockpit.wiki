@@ -18,8 +18,8 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 ### Einstellung Monitoringseiten
 * [Bearbeiten der angezeigten Metriken](#Bearbeiten-der-angezeigten-Metriken)
 * [Bearbeiten der angezeigten Datenbanken](#Bearbeiten-der-angezeigten-Datenbanken)
-* [Änderung der kontinuierlichen Zeit- und Aktualisierungsintervalle](#Änderung-der-kontinuierlichen-Zeit-und-Aktualisierungsintervalle)
-* [Änderung von statischen Zeiträumen](#Änderung-von-statischen-Zeiträumen)
+* [Einstellen der kontinuierlichen Zeit- und Aktualisierungsintervalle](#Einstellen-der-kontinuierlichen-Zeit-und-Aktualisierungsintervalle)
+* [Einstellen von statischen Zeiträumen](#Einstellen-von-statischen-Zeiträumen)
 
 
 ## Hinzufügen einer Datenbank
@@ -120,7 +120,7 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 * Für die jeweilige Seite können hier die Datenbanken durch drücken auf das 'Auge' an- und abgewählt werden:
 ![Workload Metriken](https://user-images.githubusercontent.com/38442947/88639232-d5588a00-d0bc-11ea-85f3-e34de0f7af45.png)
 
-## Änderung der kontinuierlichen Zeit und Aktualisierungsintervalle
+## Einstellen der kontinuierlichen Zeit und Aktualisierungsintervalle
 * Je nachdem welche Monitoringseite (Overview, Comparison und Workload Analysis) gerade geöffnet ist, kann diese durch drücken auf das Zahnrad bearbeitet werden:
 ![Monitoringseiten](https://user-images.githubusercontent.com/38442947/88638946-7561e380-d0bc-11ea-96ae-bdb2d91e21a3.png)
 * Hier den Reiter 'Time Range' auswählen:
@@ -134,7 +134,7 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 * Der grüne Punkt hinter 'Continuous Range' zeigt, ob aktuell eine kontinuierliche Abfrage der Datenbankdaten geschieht (Kontinuierlich bedeutet, dass die Daten in regelmäßigen Abständen aktualisiert werden): 
 ![laufende kontinuierliche Abfrage](https://user-images.githubusercontent.com/38442947/88639923-9d9e1200-d0bd-11ea-97e5-df7e2206414c.png)
 
-## Änderung von statischen Zeiträumen
+## Einstellen von statischen Zeiträumen
 * Je nachdem welche Monitoringseite (Overview, Comparison und Workload Analysis) gerade geöffnet ist, kann diese durch drücken auf das Zahnrad bearbeitet werden:
 ![Monitoringseiten](https://user-images.githubusercontent.com/38442947/88638946-7561e380-d0bc-11ea-96ae-bdb2d91e21a3.png)
 * Hier den Reiter 'Time Range' auswählen:
