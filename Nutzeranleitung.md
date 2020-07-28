@@ -15,6 +15,12 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 * [Workload starten](#Workload-starten)
 * [Workload beenden](#Workload-beenden)
 * [Laufenden Workload bearbeiten](#Laufenden-Workload-bearbeiten)
+### Einstellung Monitoringseiten
+* [Bearbeiten der angezeigten Metriken](#Bearbeiten-der-angezeigten-Metriken)
+* [Bearbeiten der angezeigten Datenbanken](#Bearbeiten-der-angezeigten-Datenbanken)
+* [Änderung der kontinuierlichen Zeit- und Aktualisierungsintervalle](#Änderung-der-kontinuierlichen-Zeit-und-Aktualisierungsintervalle)
+* [Änderung von statischen Zeiträumen](#Änderung-von-statischen-Zeiträumen)
+
 
 ## Hinzufügen einer Datenbank
 * Feld zum Anzeigen der Datenbankliste drücken:
@@ -139,7 +145,7 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 ![Zeit auswählen](https://user-images.githubusercontent.com/38442947/88641446-83fdca00-d0bf-11ea-9ac5-da92d5abaabe.png)
 * Intervall für die Aggregation der Punkte angeben:
 ![statisches Aktualisierungsintervall](https://user-images.githubusercontent.com/38442947/88641702-db9c3580-d0bf-11ea-959b-9086d5e7902a.png)
-*'SET STATIC TIME RANGE' drücken:
+* 'SET STATIC TIME RANGE' drücken:
 ![statisches Intervall senden](https://user-images.githubusercontent.com/38442947/88642648-09ce4500-d0c1-11ea-9e98-160073c11776.png)
 * Der grüne Punkt hinter 'Static Range' zeigt, dass aktuell statische Diagramme angezeigt werden(statische Diagramme aktualisieren sich nicht automatisch)
 ![laufende statische Abfrage](https://user-images.githubusercontent.com/38442947/88642897-53b72b00-d0c1-11ea-884d-c320c8bb8349.png)
