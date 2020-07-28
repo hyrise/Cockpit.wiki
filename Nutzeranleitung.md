@@ -4,7 +4,7 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 * [Hinzufügen einer Datenbank](#Hinzufügen-einer-Datenbank)
 * [Löschen einer Datenbank](#Löschen-einer-Datenbank)
 * [SQL-Anfrage senden](#SQL-Anfrage-senden)
-* [Plugins aktivieren und deaktivieren](#Plugins-aktivieren und deaktivieren)
+* [Plugins aktivieren und deaktivieren](#Plugins-aktivieren-und-deaktivieren)
 * [Einstellung eines Plugins ändern](#Einstellung-eines-Plugins-ändern)
 
 ## Hinzufügen einer Datenbank
