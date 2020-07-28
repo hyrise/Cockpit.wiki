@@ -4,7 +4,7 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 * [Hinzufügen einer Datenbank](#Hinzufügen-einer-Datenbank)
 * [Löschen einer Datenbank](#Löschen-einer-Datenbank)
 * [SQL-Anfrage senden](#SQL-Anfrage-senden)
-* [Plugins aktivieren/deaktivieren](#Plugins-aktivieren/deaktivieren)
+* [Plugins aktivieren und deaktivieren](#Plugins-aktivieren und deaktivieren)
 * [Einstellung eines Plugins ändern](#Einstellung-eines-Plugins-ändern)
 
 ## Hinzufügen einer Datenbank
@@ -33,7 +33,7 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 * Das Ergebnis kann anschließend eingesehen werden:
 ![SQL-Ergebnis](https://user-images.githubusercontent.com/38442947/88588184-6eed5080-d057-11ea-9bc6-3b3522992674.png)
 
-## Plugins aktivieren/deaktivieren
+## Plugins aktivieren und deaktivieren
 * Feld zum Anzeigen der Plugineinstellungen drücken:
 ![Feld für Plugineinstellungen](https://user-images.githubusercontent.com/38442947/88625923-fc599080-d0a9-11ea-9f25-b35eb548bbfb.png)
 * Gewünschtes Plugin durch drücken auf den Schalter aktivieren deaktivieren (das Plugin Fenster kann frei bewegt werden):
