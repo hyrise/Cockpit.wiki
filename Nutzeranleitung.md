@@ -122,21 +122,27 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 * Der beobachtete Zeitraum kann durch das 'Observed Time Range'-Dropdown auf den gewünschten Wert gesetzt werden:
 ![image](https://user-images.githubusercontent.com/38442947/88640290-10a78880-d0be-11ea-83c9-b11b42310549.png)
 * Das Aktualisierungsintervall kann durch das 'Aggregation Interval'-Dropdown gesetzt werden (die möglichen Intervalle unterscheiden sich je nach beobachteten Zeitraum):
-![image](https://user-images.githubusercontent.com/38442947/88640426-40569080-d0be-11ea-8187-e82e871e07ff.png)
-* Der grüne Punkt vor 'Continuous Range' zeigt, ob aktuell eine kontinuierliche Abfrage der Datenbankdaten geschieht (Kontinuierlich bedeutet, dass die Daten in regelmäßigen Abständen aktualisiert werden): 
-![Continuous Range](https://user-images.githubusercontent.com/38442947/88639923-9d9e1200-d0bd-11ea-97e5-df7e2206414c.png)
+![Aktualisierungsintervall](https://user-images.githubusercontent.com/38442947/88640426-40569080-d0be-11ea-8187-e82e871e07ff.png)
+* Wenn aktuell eine statische Abfrage ausgeführt wird, dann muss 'SET CONTINUOUS TIME RANGE' gedrückt werden(sonst geschieht die Aktualisierung automatisch):
+![image](https://user-images.githubusercontent.com/38442947/88643062-86612380-d0c1-11ea-9fbf-52a958bac87d.png)
+* Der grüne Punkt hinter 'Continuous Range' zeigt, ob aktuell eine kontinuierliche Abfrage der Datenbankdaten geschieht (Kontinuierlich bedeutet, dass die Daten in regelmäßigen Abständen aktualisiert werden): 
+![laufende kontinuierliche Abfrage](https://user-images.githubusercontent.com/38442947/88639923-9d9e1200-d0bd-11ea-97e5-df7e2206414c.png)
 
 ## Änderung von statischen Zeiträumen
 * Je nachdem welche Monitoringseite (Overview, Comparison und Workload Analysis) gerade geöffnet ist, kann diese durch drücken auf das Zahnrad bearbeitet werden:
 ![Monitoringseiten](https://user-images.githubusercontent.com/38442947/88638946-7561e380-d0bc-11ea-96ae-bdb2d91e21a3.png)
 * Hier den Reiter 'Time Range' auswählen:
 ![Zeit Reiter](https://user-images.githubusercontent.com/38442947/88639734-63cd0b80-d0bd-11ea-965a-48d268c903e1.png)
-
-
-
-
-
-
+* Unten zur Seite zur Bearbeitung von statischen Zeiträumen wechseln:
+![satischer Reiter](https://user-images.githubusercontent.com/38442947/88641035-f3bf8500-d0be-11ea-8d10-24ad5606958d.png)
+* Start- und Enddatum mit jeweiligen Zeitpunkt angeben(diese müssen in der Vergangenheit liegen):
+![Zeit auswählen](https://user-images.githubusercontent.com/38442947/88641446-83fdca00-d0bf-11ea-9ac5-da92d5abaabe.png)
+* Intervall für die Aggregation der Punkte angeben:
+![statisches Aktualisierungsintervall](https://user-images.githubusercontent.com/38442947/88641702-db9c3580-d0bf-11ea-959b-9086d5e7902a.png)
+*'SET STATIC TIME RANGE' drücken:
+![statisches Intervall senden](https://user-images.githubusercontent.com/38442947/88642648-09ce4500-d0c1-11ea-9e98-160073c11776.png)
+* Der grüne Punkt hinter 'Static Range' zeigt, dass aktuell statische Diagramme angezeigt werden(statische Diagramme aktualisieren sich nicht automatisch)
+![laufende statische Abfrage](https://user-images.githubusercontent.com/38442947/88642897-53b72b00-d0c1-11ea-884d-c320c8bb8349.png)
 
 
 
