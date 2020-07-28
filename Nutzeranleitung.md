@@ -1,11 +1,18 @@
 # Nutzeranleitung
-Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-Cockpits. 
+Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-Cockpits.
+## Inhaltsverzeichnis
+* [Hinzufügen einer Datenbank](#Hinzufügen-einer-Datenbank)
+* [Löschen einer Datenbank](#Löschen-einer-Datenbank)
+* [SQL-Anfrage senden](#SQL-Anfrage-senden)
+* [Plugins aktivieren/deaktivieren](#Plugins-aktivieren/deaktivieren)
+* [Einstellung eines Plugins ändern](#Einstellung-eines-Plugins-ändern)
+
 ## Hinzufügen einer Datenbank
 * Feld zum Anzeigen der Datenbankliste drücken:
 ![Feld für Datenbanken](https://user-images.githubusercontent.com/38442947/88585559-83c7e500-d053-11ea-838a-f0a00983277c.png)
 * Knopf zum Hinzufügen einer Datenbank drücken:
 ![Datenbank hinzufügen](https://user-images.githubusercontent.com/38442947/88585794-cc7f9e00-d053-11ea-8cf7-5e2748fe273c.png)
-* Daten eingeben. Die DatenbankId wird dabei direkt vom Host übernommen, kann aber auch individuell angepasst werden. Wie genau der Host angegeben werden muss, wird durch die Netzwerkkonfiguration festgelegt. Zuletzt auf 'Save' drücken.
+* Daten eingeben. Die DatenbankId wird dabei direkt vom Host übernommen, kann aber auch individuell angepasst werden. Wie genau der Host angegeben werden muss, wird durch die Netzwerkkonfiguration festgelegt. Zuletzt auf 'Save' drücken:
 ![Datenbank Dialog](https://user-images.githubusercontent.com/38442947/88586168-56c80200-d054-11ea-94ad-f96282c293fd.png)
 
 ## Löschen einer Datenbank
@@ -24,7 +31,23 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 * SQL-Anfrage eingeben und mit "send query" an die Datenbank senden:
 ![SQl-Dialog](https://user-images.githubusercontent.com/38442947/88587898-fd150700-d056-11ea-95a7-9f6c58dc5e98.png)
 * Das Ergebnis kann anschließend eingesehen werden:
-![image](https://user-images.githubusercontent.com/38442947/88588184-6eed5080-d057-11ea-9bc6-3b3522992674.png)
+![SQL-Ergebnis](https://user-images.githubusercontent.com/38442947/88588184-6eed5080-d057-11ea-9bc6-3b3522992674.png)
+
+## Plugins aktivieren/deaktivieren
+* Feld zum Anzeigen der Plugineinstellungen drücken:
+![Feld für Plugineinstellungen](https://user-images.githubusercontent.com/38442947/88625923-fc599080-d0a9-11ea-9f25-b35eb548bbfb.png)
+* Gewünschtes Plugin durch drücken auf den Schalter aktivieren deaktivieren (das Plugin Fenster kann frei bewegt werden):
+![Plugin Dialog](https://user-images.githubusercontent.com/38442947/88626111-58241980-d0aa-11ea-8f9a-463c6aa421e0.png)
+
+## Einstellung eines Plugins ändern
+* Feld zum Anzeigen der Plugineinstellungen drücken:
+![Feld für Plugineinstellungen](https://user-images.githubusercontent.com/38442947/88625923-fc599080-d0a9-11ea-9f25-b35eb548bbfb.png)
+* Durch drücken auf das Zahnrad bei einem aktivierten Plugin werde alle möglichen Einstellungen angezeigt:
+![Plugin Ansicht](https://user-images.githubusercontent.com/38442947/88626395-d97bac00-d0aa-11ea-9170-d1a9bc2cd57a.png)
+* Die Plugin Einstellungen können durch Eingabe und Senden mithilfe von 'Save' geändert werden. Zusätzlich kann durch Hovern über das 'Fragezeichenfeld' eine Erklärung der Einstellung dargestellt werden:
+![Plugin Einstellungen Ansicht](https://user-images.githubusercontent.com/38442947/88626555-1d6eb100-d0ab-11ea-8e2f-609fbfd64b41.png)
+
+
 
 
 
