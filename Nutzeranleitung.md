@@ -8,6 +8,18 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 * [Einstellung eines Plugins ändern](#Einstellung-eines-Plugins-ändern)
 * [Abrufen der Plugin-Logs in der Pluginübersicht](#Abrufen-der-Plugin-Logs-in-der-Pluginübersicht)
 * [Abrufen der Plugin-Logs in den Diagrammen](#Abrufen-der-Plugin-Logs-in-den-Diagrammen)
+* [Laden und Entfernen von Daten in die Datenbanken](#Laden-und-Entfernen-von-Daten-in-die-Datenbanken)
+* [Workload starten](#Workload-starten)
+* [Workload beenden](#Workload-beenden)
+* [Laufenden Workload bearbeiten](#Laufenden-Workload-bearbeiten)
+
+
+
+
+Laden und Entfernen von Daten in die Datenbanken
+Workload starten
+Workload beenden
+Laufenden Workload bearbeiten
 
 ## Hinzufügen einer Datenbank
 * Feld zum Anzeigen der Datenbankliste drücken:
@@ -62,6 +74,43 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 ![Diagramm](https://user-images.githubusercontent.com/38442947/88633654-9410ac00-d0b5-11ea-816a-2a8149a484ff.png)
 * Diese Linien können angeklickt werden, was die jeweilige Lognachricht anzeigt(diese sind frei beweglich und können durch das 'x' geschlossen werden): 
 ![Plugin Popup](https://user-images.githubusercontent.com/38442947/88633921-f5387f80-d0b5-11ea-8c8e-11d436652a10.png)
+
+## Laden und Entfernen von Daten in die Datenbanken
+* Feld für die Workloadeinstellungen drücken:
+![Feld für Workloadeinstellungen](https://user-images.githubusercontent.com/38442947/88635466-f8cd0600-d0b7-11ea-8884-4feac07ea336.png)
+* In den Workloadeinstellungen die gewünschten Daten wählen oder abwählen(TCP-H 0.1 ist per default vorgeladen):
+![Daten laden](https://user-images.githubusercontent.com/38442947/88635676-39c51a80-d0b8-11ea-9559-0bf74a4b8d7a.png)
+
+## Workload starten
+* Feld für die Workloadeinstellungen drücken:
+![Feld für Workloadeinstellungen](https://user-images.githubusercontent.com/38442947/88635466-f8cd0600-d0b7-11ea-8884-4feac07ea336.png)
+* Daten für den jeweiligen Workload laden, da sonst das Starten des Workloads nicht möglich ist:
+![Daten laden](https://user-images.githubusercontent.com/38442947/88635676-39c51a80-d0b8-11ea-9559-0bf74a4b8d7a.png)
+* Workload auswählen und die jeweilige Anzahl von Anfragen pro Sekunde, die an die Datenbank gesendet werden, wählen(Eingabe per Zahl oder Schieberegler). Anschließend auf 'Play' drücken: 
+![Workload Dialog](https://user-images.githubusercontent.com/38442947/88636138-cf60aa00-d0b8-11ea-8173-d5a9dd702731.png)
+* Bei laufenden Workload färbt sich der 'Play'-Knopf grün:
+![Workload läuft Dialog](https://user-images.githubusercontent.com/38442947/88636367-177fcc80-d0b9-11ea-9fcd-ed827d329e17.png)
+
+## Workload beenden
+* Feld für die Workloadeinstellungen drücken:
+![Feld für Workloadeinstellungen](https://user-images.githubusercontent.com/38442947/88635466-f8cd0600-d0b7-11ea-8884-4feac07ea336.png)
+* Bei laufenden Workload ist der 'Play'-Knopf grün gefärbt, jetzt kann Stopp gedrückt werden (löscht alle anfragen in der Warteschlange):
+![Workload läuft Dialog](https://user-images.githubusercontent.com/38442947/88636367-177fcc80-d0b9-11ea-9fcd-ed827d329e17.png)
+
+## Laufenden Workload bearbeiten
+* Feld für die Workloadeinstellungen drücken:
+![Feld für Workloadeinstellungen](https://user-images.githubusercontent.com/38442947/88635466-f8cd0600-d0b7-11ea-8884-4feac07ea336.png)
+* Die Anfragen, welche pro Sekunde an die Datenbank gesendet werden, können durch den Schieberegler oder die Texteingabe bearbeitet werden:
+![Workload läuft Dialog](https://user-images.githubusercontent.com/38442947/88636367-177fcc80-d0b9-11ea-9fcd-ed827d329e17.png)
+* Bei aktiviertem Workload können durch einen Tabwechsel die Detaileinstellungen aufgerufen werden:
+![Workload tabs](https://user-images.githubusercontent.com/38442947/88637436-709c3000-d0ba-11ea-8907-4b0efe6742a3.png)
+* In den Detaileinstellungen kann durch den Schieberegler oder die Texteingabe für jede Anfrage im Workload ein Geweicht festgelegt werden: 
+![Workload Detaileinstellungen](https://user-images.githubusercontent.com/38442947/88636750-9d9c1300-d0b9-11ea-97c5-22a2c9f71b58.png)
+
+
+
+
+ 
 
 
 
