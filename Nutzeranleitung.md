@@ -6,6 +6,8 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 * [SQL-Anfrage senden](#SQL-Anfrage-senden)
 * [Plugins aktivieren und deaktivieren](#Plugins-aktivieren-und-deaktivieren)
 * [Einstellung eines Plugins ändern](#Einstellung-eines-Plugins-ändern)
+* [Abrufen der Plugin-Logs in der Pluginübersicht](#Abrufen-der-Plugin-Logs-in-der-Pluginübersicht)
+* [Abrufen der Plugin-Logs in den Diagrammen](#Abrufen-der-Plugin-Logs-in-den-Diagrammen)
 
 ## Hinzufügen einer Datenbank
 * Feld zum Anzeigen der Datenbankliste drücken:
@@ -34,18 +36,36 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 ![SQL-Ergebnis](https://user-images.githubusercontent.com/38442947/88588184-6eed5080-d057-11ea-9bc6-3b3522992674.png)
 
 ## Plugins aktivieren und deaktivieren
-* Feld zum Anzeigen der Plugineinstellungen drücken:
-![Feld für Plugineinstellungen](https://user-images.githubusercontent.com/38442947/88625923-fc599080-d0a9-11ea-9f25-b35eb548bbfb.png)
+* Feld zum Anzeigen der Pluginübersicht drücken:
+![Feld für Pluginübersicht](https://user-images.githubusercontent.com/38442947/88625923-fc599080-d0a9-11ea-9f25-b35eb548bbfb.png)
 * Gewünschtes Plugin durch drücken auf den Schalter aktivieren deaktivieren (das Plugin Fenster kann frei bewegt werden):
 ![Plugin Dialog](https://user-images.githubusercontent.com/38442947/88626111-58241980-d0aa-11ea-8f9a-463c6aa421e0.png)
 
 ## Einstellung eines Plugins ändern
-* Feld zum Anzeigen der Plugineinstellungen drücken:
-![Feld für Plugineinstellungen](https://user-images.githubusercontent.com/38442947/88625923-fc599080-d0a9-11ea-9f25-b35eb548bbfb.png)
+* Feld zum Anzeigen der Pluginübersicht drücken:
+![Feld für Pluginübersicht](https://user-images.githubusercontent.com/38442947/88625923-fc599080-d0a9-11ea-9f25-b35eb548bbfb.png)
 * Durch drücken auf das Zahnrad bei einem aktivierten Plugin werde alle möglichen Einstellungen angezeigt:
 ![Plugin Ansicht](https://user-images.githubusercontent.com/38442947/88626395-d97bac00-d0aa-11ea-9170-d1a9bc2cd57a.png)
 * Die Plugin Einstellungen können durch Eingabe und Senden mithilfe von 'Save' geändert werden. Zusätzlich kann durch Hovern über das 'Fragezeichenfeld' eine Erklärung der Einstellung dargestellt werden:
 ![Plugin Einstellungen Ansicht](https://user-images.githubusercontent.com/38442947/88626555-1d6eb100-d0ab-11ea-8e2f-609fbfd64b41.png)
+
+## Abrufen der Plugin-Logs in der Pluginübersicht
+* Feld zum Anzeigen der Pluginübersicht drücken:
+![Feld für Pluginübersicht](https://user-images.githubusercontent.com/38442947/88625923-fc599080-d0a9-11ea-9f25-b35eb548bbfb.png)
+* Durch drücken auf 'plugin log messages' kann die Anzeige erweitert werden:
+![Plugin Dialog](https://user-images.githubusercontent.com/38442947/88626111-58241980-d0aa-11ea-8f9a-463c6aa421e0.png)
+* Das Textfeld für die Logs aktualisiert sich selbständig und ist scrollbar:
+![Plugin Log Nachrichten](https://user-images.githubusercontent.com/38442947/88633274-0c2aa200-d0b5-11ea-9fb6-f535599cb312.png)
+
+## Abrufen der Plugin Logs in den Diagrammen
+* Lognachrichten werden als graue Balken zum Zeitpunkt ihres Auftretens in die Liniendiagramme gezeichnet:
+![Diagramm](https://user-images.githubusercontent.com/38442947/88633654-9410ac00-d0b5-11ea-816a-2a8149a484ff.png)
+* Diese Linien können angeklickt werden, was die jeweilige Lognachricht anzeigt(diese sind frei beweglich und können durch das 'x' geschlossen werden): 
+![Plugin Popup](https://user-images.githubusercontent.com/38442947/88633921-f5387f80-d0b5-11ea-8c8e-11d436652a10.png)
+
+
+
+
 
 
 
