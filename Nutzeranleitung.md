@@ -1,25 +1,20 @@
 # Nutzeranleitung
 Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-Cockpits.
 ## Inhaltsverzeichnis
+### Datenbankeinstellungen
 * [Hinzufügen einer Datenbank](#Hinzufügen-einer-Datenbank)
 * [Löschen einer Datenbank](#Löschen-einer-Datenbank)
 * [SQL-Anfrage senden](#SQL-Anfrage-senden)
+### Plugins
 * [Plugins aktivieren und deaktivieren](#Plugins-aktivieren-und-deaktivieren)
 * [Einstellung eines Plugins ändern](#Einstellung-eines-Plugins-ändern)
 * [Abrufen der Plugin-Logs in der Pluginübersicht](#Abrufen-der-Plugin-Logs-in-der-Pluginübersicht)
 * [Abrufen der Plugin-Logs in den Diagrammen](#Abrufen-der-Plugin-Logs-in-den-Diagrammen)
+### Workload Bedienung
 * [Laden und Entfernen von Daten in die Datenbanken](#Laden-und-Entfernen-von-Daten-in-die-Datenbanken)
 * [Workload starten](#Workload-starten)
 * [Workload beenden](#Workload-beenden)
 * [Laufenden Workload bearbeiten](#Laufenden-Workload-bearbeiten)
-
-
-
-
-Laden und Entfernen von Daten in die Datenbanken
-Workload starten
-Workload beenden
-Laufenden Workload bearbeiten
 
 ## Hinzufügen einer Datenbank
 * Feld zum Anzeigen der Datenbankliste drücken:
