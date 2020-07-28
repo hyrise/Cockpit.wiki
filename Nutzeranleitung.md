@@ -102,10 +102,35 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 * In den Detaileinstellungen kann durch den Schieberegler oder die Texteingabe für jede Anfrage im Workload ein Geweicht festgelegt werden: 
 ![Workload Detaileinstellungen](https://user-images.githubusercontent.com/38442947/88636750-9d9c1300-d0b9-11ea-97c5-22a2c9f71b58.png)
 
+## Bearbeiten der angezeigten Metriken
+* Je nachdem welche Monitoringseite (Overview, Comparison und Workload Analysis) gerade geöffnet ist, kann diese durch drücken auf das Zahnrad bearbeitet werden:
+![Monitoringseiten](https://user-images.githubusercontent.com/38442947/88638946-7561e380-d0bc-11ea-96ae-bdb2d91e21a3.png)
+* Für die jeweilige Seite können hier die Metriken durch drücken auf das 'Auge' an- und abgewählt werden:
+![Workload Metriken](https://user-images.githubusercontent.com/38442947/88639232-d5588a00-d0bc-11ea-85f3-e34de0f7af45.png)
 
+## Bearbeiten der angezeigten Datenbanken
+* Je nachdem welche Monitoringseite (Overview, Comparison und Workload Analysis) gerade geöffnet ist, kann diese durch drücken auf das Zahnrad bearbeitet werden:
+![Monitoringseiten](https://user-images.githubusercontent.com/38442947/88638946-7561e380-d0bc-11ea-96ae-bdb2d91e21a3.png)
+* Für die jeweilige Seite können hier die Datenbanken durch drücken auf das 'Auge' an- und abgewählt werden:
+![Workload Metriken](https://user-images.githubusercontent.com/38442947/88639232-d5588a00-d0bc-11ea-85f3-e34de0f7af45.png)
 
+## Änderung der kontinuierlichen Zeit und Aktualisierungsintervalle
+* Je nachdem welche Monitoringseite (Overview, Comparison und Workload Analysis) gerade geöffnet ist, kann diese durch drücken auf das Zahnrad bearbeitet werden:
+![Monitoringseiten](https://user-images.githubusercontent.com/38442947/88638946-7561e380-d0bc-11ea-96ae-bdb2d91e21a3.png)
+* Hier den Reiter 'Time Range' auswählen:
+![Zeit Reiter](https://user-images.githubusercontent.com/38442947/88639734-63cd0b80-d0bd-11ea-965a-48d268c903e1.png)
+* Der beobachtete Zeitraum kann durch das 'Observed Time Range'-Dropdown auf den gewünschten Wert gesetzt werden:
+![image](https://user-images.githubusercontent.com/38442947/88640290-10a78880-d0be-11ea-83c9-b11b42310549.png)
+* Das Aktualisierungsintervall kann durch das 'Aggregation Interval'-Dropdown gesetzt werden (die möglichen Intervalle unterscheiden sich je nach beobachteten Zeitraum):
+![image](https://user-images.githubusercontent.com/38442947/88640426-40569080-d0be-11ea-8187-e82e871e07ff.png)
+* Der grüne Punkt vor 'Continuous Range' zeigt, ob aktuell eine kontinuierliche Abfrage der Datenbankdaten geschieht (Kontinuierlich bedeutet, dass die Daten in regelmäßigen Abständen aktualisiert werden): 
+![Continuous Range](https://user-images.githubusercontent.com/38442947/88639923-9d9e1200-d0bd-11ea-97e5-df7e2206414c.png)
 
- 
+## Änderung von statischen Zeiträumen
+* Je nachdem welche Monitoringseite (Overview, Comparison und Workload Analysis) gerade geöffnet ist, kann diese durch drücken auf das Zahnrad bearbeitet werden:
+![Monitoringseiten](https://user-images.githubusercontent.com/38442947/88638946-7561e380-d0bc-11ea-96ae-bdb2d91e21a3.png)
+* Hier den Reiter 'Time Range' auswählen:
+![Zeit Reiter](https://user-images.githubusercontent.com/38442947/88639734-63cd0b80-d0bd-11ea-965a-48d268c903e1.png)
 
 
 
