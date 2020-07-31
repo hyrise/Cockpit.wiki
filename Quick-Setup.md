@@ -28,19 +28,27 @@ All components are available as Docker images, the necessary Docker-Images are p
 
 ---
 You can always check the current state of your Container via
+
 `docker ps -a`
 
 To check the creation date and used images run
+
 `docker images`
 
 If you want to manually pull newer images for the Deployment Setup run
+
 `docker-compose -f docker-compose.deployment.yml pull`
 
 Newer images can be updated individually via
+
 `docker pull udopigorsch/cockpit-backend:latest`
+
 `docker pull udopigorsch/cockpit-manager:latest`
+
 `docker pull udopigorsch/cockpit-generator:latest`
+
 `docker pull udopigorsch/cockpit-frontend:latest`
+
 `docker pull udopigorsch/hyrise:bp1920`
 
 ---
