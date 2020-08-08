@@ -8,12 +8,12 @@
 * Verbesserung der Response bei der Sortierung der Anfragen in der "Workload Analysis"
 * Unterschiede bei den Settings-Dialogen (Databases, Plugins, Workload)
 
-### Won't fixes in the backend
-* Resetting of the cursor when the transaction is aborted (#738)
-* Automatically empty queue when changing the workload weights (#669)
-* Provide historical data for detailed query information endpoint (#665)
-* Testing of the negative throughput endpoint (#742)
-* Provide a guide for defining custom drivers (#739)
-* Fix of the storage data (#743)
+### Won't fixes im Backend
+* Zurücksetzen des Cursors, wenn eine Transaktion abgebrochen wird (#738)
+* Automatisches Leeren der Queue, wenn Workload-Konfiguration sich ändert (#669)
+* Bereitstellung der historischen Daten für den `detailed query information` Endpunkt (#665)
+* Testen des `negative throughput` Endpunktes (#742)
+* Die Anleitung, wie man ein Driver selbst definiert (#739)
+* Fix des `storage` Endpunktes (#743)
 
 
