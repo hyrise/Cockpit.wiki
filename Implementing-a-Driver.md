@@ -46,7 +46,7 @@ class Connector:
         }
 ```
 
-## Definitions Functions 
+## Definitions interface Functions 
 
 ### get_scalefactors() -> List
 
