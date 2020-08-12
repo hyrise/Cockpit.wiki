@@ -1,0 +1,104 @@
+# Implementing a Driver 
+
+The following are instructions for how to implement a new driver for a system. Inside a driver is the execution logic of a workload. The driver needs to implement the following interfaces: 
+
+* get_scalefactors()
+* get_default_weights()
+* generate(scalefactor, frequency, weights)
+* get_table_names(scalefactor)
+* get_load_queries(scalefactor)
+* get_delete_queries(scalefactor)
+* execute_task(task, cursor, worker_id)
+
+The new *driver X* needs to be implemented in `hyrisecockpit.drivers`. Inside this folder you need to create a new folder for the driver. Inside this folder the interfaces need to be implemented in a class Named *XDriver* in x_driver.py` : 
+
+```
+hyrisecockpit
+|-> drivers
+		|-> job
+		|-> job
+		|-> driver_x
+				|-> x_driver.py
+```
+
+Is the driver implemented you need to add it to the *connector* in `hyrisecockpit.drivers.connector`. Import the driver and add
+it in `get_workload_drivers`:
+
+```python
+...
+from hyrisecockpit.drivers.tpch.tpch_driver import TpchDriver
+from hyrisecockpit.drivers.tpch.x_driver import XDriver
+
+...
+
+class Connector:
+...
+
+    @classmethod
+    def get_workload_drivers(cls):
+        """Return a dictionary with workload drivers."""
+        return {
+            "tpch": TpchDriver(),
+            "tpcc": TpccDriver(),
+            "tpcds": TpcdsDriver(),
+            "job": JobDriver(),
+            "x": XDriver(),
+        }
+```
+
+## Definitions Functions 
+
+### get_scalefactors() -> List
+
+This function needs to return the scale factors that are supported for this workload. The scale factors need to be returned in a list from the type float.
+
+### get_default_weights() -> Dict
+
+Returns the default weights for the queries of the workload. The weights are handed over to the generating function of the table. This function needs to return a dictionary where the key is the name of the query and the value the weight of the query. The weight needs to be a float. *1.0* is the normal distribution. If you have no weights please return an empty dictionary.
+
+### generate(scalefactor, frequency, weights) -> List
+
+This Funktion needs to return a list with workload tasks. The workload tasks are published by the workload generator and executed by the *task_worker*. The task will be executed by the *execute_task* function from this driver. You can use the frequency and weights argument to generate the right amount of tasks. 
+The task object needs to be a dictionary with the keys *query*, *args* (parameter), *scalefactor*, *query_type*.
+
+### get_table_names(scalefactor) -> Dict 
+
+Returns a dictionary with all table names that belong to this workload. The key is the name of the table of the workload and the value is the table representation inside the hyrise. One example is:  
+
+```python
+return {
+	"customer": "customer_tpcds_1_0",
+	...
+}
+```
+
+
+### get_load_queries(scalefactor) -> Dict
+
+Needs to return a dictionary where the key is the name of the table in the hyrise and the value the sql command to load the table. One example is: 
+
+```python
+return {
+	"customer_tpcds_1_0": "COPY customer_tpcds_1_0 FROM '/usr/local/hyrise/cached_tables/tpcds_0_1/customer.bin';",
+	...
+}
+```
+
+
+### get_delete_queries(scalefactor) -> Dict
+
+Needs to return a dictionary where the key is the name of the table in the hyrise and the value the sql command to delete the table. One example is: 
+
+```python
+return {
+	"customer_tpcds_1_0": "DELETE customer_tpcds_1_0;",
+	...
+}
+```
+
+### execute_task(task, cursor, worker_id) -> Tuple[int, int, float, str, bool]:
+
+This function needs to handle the execution of the task that was generated in the *generate* function. For that, the function gets a cursor object as an argument. The cursor is defined in `hyrisecockpit.database_manager.cursor.HyriseCursor`. It uses its main functionality from psycopg2 (https://www.psycopg.org/). 
+This function needs to return the start timestamp of the execution, the latency (end timestamp - start timestamp), the scale factor of the workload, the query type, and if it was successfully committed.  
+
+## Default driver 
