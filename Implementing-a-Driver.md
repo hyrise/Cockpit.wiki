@@ -46,9 +46,7 @@ class Connector:
         """Return a dictionary with workload drivers."""
         return {
             "tpch": TpchDriver(),
-            "tpcc": TpccDriver(),
-            "tpcds": TpcdsDriver(),
-            "job": JobDriver(),
+            ...
             "x": XDriver(),
         }
 ```
