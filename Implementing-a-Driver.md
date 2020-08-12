@@ -1,3 +1,8 @@
+# Basic Idea 
+
+The cockpit's only task is to execute the task and get all relevant meta information. We created drivers for the workload/benchmarks that define the logic for them. The generator uses the driver to generate the tasks. The database uses the driver to execute the tasks. We decided that the best generic implementation is to find an abstraction for the workloads. A workload is defined by a name (type) and its scale factor, frequency, and weights. The Cockpit understands a workload by these attributes and it communicates with these attributes with the driver. How exactly the tables are named in the database and in which folder the queries are located (or how they are generated) is implemented in the driver. 
+The drivers and the cockpit are connected via the connector. The connector is managing a dictionary with all drivers for the database component and a dictionary with Workload Objects (that are including the driver) for every workload that the generator can use.
+
 # Implementing a Driver 
 
 The following are instructions for how to implement a new driver for a system. Inside a driver is the execution logic of a workload. The driver needs to implement the following interfaces: 
@@ -39,9 +44,7 @@ class Connector:
         """Return a dictionary with workload drivers."""
         return {
             "tpch": TpchDriver(),
-            "tpcc": TpccDriver(),
-            "tpcds": TpcdsDriver(),
-            "job": JobDriver(),
+            ...
             "x": XDriver(),
         }
 ```
