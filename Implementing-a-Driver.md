@@ -28,6 +28,16 @@ hyrisecockpit
 				|-> x_driver.py
 ```
 
+````python
+class XDriver
+
+    def get_scalefactors(): 
+    ...
+
+    def execute_task(task, cursor, worker_id): 
+    ...
+```
+
 Is the driver implemented you need to add it to the *connector* in `hyrisecockpit.drivers.connector`. Import the driver and add
 it in `get_workload_drivers`:
 
