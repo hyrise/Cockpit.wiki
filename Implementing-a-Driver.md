@@ -1,3 +1,7 @@
+# Basic Idea 
+
+![Basic Architecture](images/Basic_Architecture.pdf)
+
 # Implementing a Driver 
 
 The following are instructions for how to implement a new driver for a system. Inside a driver is the execution logic of a workload. The driver needs to implement the following interfaces: 
