@@ -104,6 +104,6 @@ return {
 ### execute_task(task, cursor, worker_id) -> Tuple[int, int, float, str, bool]:
 
 This function needs to handle the execution of the task that was generated in the *generate* function. For that, the function gets a cursor object as an argument. The cursor is defined in `hyrisecockpit.database_manager.cursor.HyriseCursor`. It uses its main functionality from psycopg2 (https://www.psycopg.org/). 
-This function needs to return the start timestamp of the execution, the latency (end timestamp - start timestamp), the scale factor of the workload, the query type, and if it was successfully committed.  
+This function needs to return the start timestamp of the execution, the latency (end timestamp - start timestamp), the scale factor of the workload, the query type, and if it was successfully committed in this order as a Tupel.  
 
 ## Default driver 
