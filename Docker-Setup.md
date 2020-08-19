@@ -17,3 +17,4 @@ Please refer to https://docs.docker.com/docker-for-windows/install/
 To get a better understanding of how docker is working I recommend the following training: https://training.play-with-docker.com/dev-stage1/
 
 
+more information coming soon.
