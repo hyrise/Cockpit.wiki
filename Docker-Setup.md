@@ -62,7 +62,7 @@ We can start the containers with:
 `docker-compose up backend influxdb frontend hyrise_1 hyrise_2`
 
 The Frontend will be reachable via http://127.0.0.1.
-To add a hyrise running in a container we can register it over the frontend for example with the address `hyrise_1:5432`.  
+To add a hyrise running in a container we can register it over the frontend for example with the host `hyrise_1` and port `5432`. The host of the hyrise is defined over its name. Moreover `hyrise_2` is running on port 6432. Container can just communicate to each other over their names.  
 
 ### Set up the cockpit with no deployment scenario and no hyrise
 
