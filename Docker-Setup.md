@@ -75,7 +75,7 @@ We can start the containers with:
 `docker-compose up backend influxdb frontend`
 
 The Frontend will be reachable via http://127.0.0.1.
-Since the hyrise is not running in the docker setup we can add it in the frontend the normal way. 
+Since the hyrise is not running in the docker setup we can add it in the frontend the normal way. So if the hyrise is running on `vm-taka-tuka.de` on port `1234` the host in the frontend will be `vm-taka-tuka.de` and port `1234`. 
 
 ### Deployment setup
 
