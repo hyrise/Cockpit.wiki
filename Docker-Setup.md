@@ -42,7 +42,7 @@ If you want to run the containers in the background use the `-d` flag:
 
 ### Running Setup on server or VM 
 
-If you run the setup on a remote server or VM you need to build the frontend explicitly. The reason is that you need to set the address off the machine in build time. So if your server has the address `123.123.123.123` you need to st the `VUE_APP_BACKEND_HOST` environment variable by running: 
+If you run the setup on a remote server or VM you need to build the frontend explicitly. The reason is that you need to set the address off the machine in build time. So if your server has the address `123.123.123.123` you need to set the `VUE_APP_BACKEND_HOST` environment variable by running: 
 
 `docker-compose build --no-cache --build-arg VUE_APP_BACKEND_HOST=123.123.123.123 frontend`
 
