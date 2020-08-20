@@ -61,7 +61,7 @@ The backend via. 123.123.123.123:8000.
 
 ### Build hyrise image
 
-If you use `docker-compose up`, docker will lock if an hyrise image exists. If not it will pull it from docker hub. This image is optimized to run on most architectures. If you want to use an optimized hyrise for your architecture you can build the image manually. For that run:
+If you use `docker-compose up`, docker will look if a hyrise image exists. If not it will pull it from docker hub. This image is optimized to run on most architectures. If you want to use an optimized hyrise for your architecture you can build the image manually. For that run:
 
 `docker image build --no-cache --tag hyrise/bp1920:hyrise ./hyrise` 
 
