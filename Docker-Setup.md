@@ -14,7 +14,7 @@ Please refer to https://docs.docker.com/docker-for-windows/install/
 
 ## Basic Usage 
 
-To get a better understanding how docker is working I recommend the following training: https://training.play-with-docker.com/dev-stage1/
+To get a better understanding of how docker is working I recommend the following training: https://training.play-with-docker.com/dev-stage1/
 
 Inside the docker setup we have five Images: 
 
@@ -26,13 +26,13 @@ Inside the docker setup we have five Images:
 
 The hyrise images are based on the same base image. 
 
-### Running Setup on local machine 
+### Running Setup on the local machine 
 
-If you are running the cockpit and your browser all on the local machine you kann run: 
+If you are running the cockpit and your browser all on the local machine you can run: 
 
 `docker-compose up` 
 
-to build and start all  images. If you just want to run the cockpit components in docker you can use: 
+to build and start all images. If you just want to run the cockpit components in docker you can use: 
 
 `docker-compose up backend frontend influxdb`
 
@@ -40,9 +40,9 @@ If you want to run the containers in the background use the `-d` flag:
 
 `docker-compose up -d` 
 
-### Running Setup on server or vm 
+### Running Setup on server or VM 
 
-If you run the setup on a remote server or vm you need to build the frontend explicitly. The reason is that you need to set the address off the machine in build time. So if your server has the address `123.123.123.123` you need to st the `VUE_APP_BACKEND_HOST` environment variable by running: 
+If you run the setup on a remote server or VM you need to build the frontend explicitly. The reason is that you need to set the address off the machine in build time. So if your server has the address `123.123.123.123` you need to st the `VUE_APP_BACKEND_HOST` environment variable by running: 
 
 `docker-compose build --no-cache --build-arg VUE_APP_BACKEND_HOST=123.123.123.123 frontend`
 
@@ -55,7 +55,7 @@ to start the components
 
 ### Build hyrise image
 
-If you use `docker-compose up`, docker will lock if an hyrise image exists. If not it will pull it from docker hub. This image is optimised to run on the most architectures. If you want to use an optimised hyrise for your architecture you can build the image manually. For that run:
+If you use `docker-compose up`, docker will lock if an hyrise image exists. If not it will pull it from docker hub. This image is optimized to run on most architectures. If you want to use an optimized hyrise for your architecture you can build the image manually. For that run:
 
 `docker image build --no-cache --tag hyrise/bp1920:hyrise ./hyrise` 
 
@@ -67,7 +67,7 @@ to start the components.
 
 ### Add a hyrise in the frontend
 
-If you hyrise is not running in docker you can add it the normal way. For example your hyrise is running at the machine with the ip `123.123.123.123` on port `1234` you can add it with:
+If the hyrise is not running in docker you can add it the normal way. For example, your hyrise is running at the machine with the IP `123.123.123.123` on port `1234` you can add it with:
 
 host: `123.123.123.123`
 port: `1234`
@@ -84,7 +84,7 @@ and
 host: `hyrise_2`
 port: `5432`
 
-You need to use the container names, because docker containers can just communicate over their names. 
+You need to use the container names because docker containers can just communicate over their names. 
 
 ### Quick fixes 
 
