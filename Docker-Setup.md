@@ -40,7 +40,8 @@ If you want to run the containers in the background use the `-d` flag:
 
 `docker-compose up -d` 
 
-The frontend will be reachable over 127.0.0.1:5000
+The frontend will be reachable via. 127.0.0.1:5000.
+The backend via. 127.0.0.1:8000.
 
 ### Running Setup on server or VM 
 
@@ -54,7 +55,9 @@ After that you can run:
 
 to start the components
 
-The frontend will be reachable over 123.123.123.123:5000
+The frontend will be reachable over 123.123.123.123:5000.
+The backend via. 123.123.123.123:8000.
+
 
 ### Build hyrise image
 
