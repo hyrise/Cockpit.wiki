@@ -67,14 +67,13 @@ to start the components.
 
 ### Add a hyrise in the frontend
 
-If the hyrise is not running in docker you can add it the normal way. For example, your hyrise is running at the machine with the IP `123.123.123.123` on port `1234` you can add it with:
-
+If the hyrise is not running in docker you can add it in the frontend UI the normal way (click on database, click on add database, enter host and port). For example, your hyrise is running at the machine with the IP `123.123.123.123` on port `1234` you can enter:
 host: `123.123.123.123`
 port: `1234`
 
 *Please remember: if you are using a not dockerized hyrise you need to have the cached tables in the location /usr/local/hyrise you can download the files via https://www.dropbox.com/s/sseekrbu1i6o96n/cached_tables.tar.xz?dl=0*
 
-If you use the hyrise in the docker containers you can add them with: 
+If you use the hyrise in the docker containers you can add them in the fronted UI (click on database, click on add database, enter host and port) with: 
 
 host: `hyrise_1`
 port: `5432`
