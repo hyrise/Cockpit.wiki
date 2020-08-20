@@ -40,6 +40,8 @@ If you want to run the containers in the background use the `-d` flag:
 
 `docker-compose up -d` 
 
+The frontend will be reachable over 127.0.0.1:5000
+
 ### Running Setup on server or VM 
 
 If you run the setup on a remote server or VM you need to build the frontend explicitly. The reason is that you need to set the address off the machine in build time. So if your server has the address `123.123.123.123` you need to set the `VUE_APP_BACKEND_HOST` environment variable by running: 
@@ -52,6 +54,7 @@ After that you can run:
 
 to start the components
 
+The frontend will be reachable over 123.123.123.123:5000
 
 ### Build hyrise image
 
