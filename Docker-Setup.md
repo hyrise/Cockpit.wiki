@@ -103,4 +103,4 @@ You need to use the container names because docker containers can just communica
 ### Quick fixes 
 
 * If docker throws an error with the hyrise containers, try to build it manually with: `docker image build --no-cache --tag hyrise/bp1920:hyrise ./hyrise`
-* If you have problems building the hyrise image try to reduce the threads for make: for example, if the default four threads are too many and you want to change it to two adjust the line `&& make hyriseServer -j 4 \` in the docker file (in `hyrise/Dockerfile`) to ` && make hyriseServer -j 2 \`.
+* If you have problems building the hyrise image try to reduce the threads for make: for example, if the default four threads are too many and you want to change it to two adjust ENV `ENV THREADS 4` in the docker file (in `hyrise/Dockerfile`) to ` ENV THREADS 2`.
