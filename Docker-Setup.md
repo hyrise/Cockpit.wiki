@@ -80,6 +80,8 @@ After that you can run:
 
 to start the components.
 
+This way the hyrise will be build for the native architecture of your machine. If you want to build the hyrise optimized for a different architecture you can set the environment variable `ARCHITECTURE` in the hyrise dockerfile (`hyrise/Dockerfile`). For example you could replace `ENV ARCHITECTURE native` to `ENV ARCHITECTURE core2`. There are many other options you can use. For that please have a look at https://gcc.gnu.org/onlinedocs/gcc/x86-Options.html. Please be aware that if you chose a newer architecture than the one of your system, there is a change that the hyrise will not work.   
+
 ### Add a hyrise in the frontend
 
 If the hyrise is not running in docker you can add it in the frontend UI the normal way (click on database, click on add database, enter host and port). For example, your hyrise is running at the machine with the IP `123.123.123.123` on port `1234` you can enter:
