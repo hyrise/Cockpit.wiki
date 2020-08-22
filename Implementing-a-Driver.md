@@ -116,4 +116,9 @@ return {
 This function needs to handle the execution of the task that was generated in the *generate* function. For that, the function gets a cursor object as an argument. The cursor is defined in `hyrisecockpit.database_manager.cursor.HyriseCursor`. It uses its main functionality from psycopg2 (https://www.psycopg.org/). 
 This function needs to return the start timestamp of the execution, the latency (end timestamp - start timestamp), the scale factor of the workload, the query type, and if it was successfully committed in this order as a Tupel.  
 
+## Quick fixes 
+
+* if you get the error `ModuleNotFoundError: No module named 'hyrisecockpit.drivers.driver_x` try to add an empty `__init__.py` in the directory `driver_x` of your new driver. 
+
+
 ## Default driver 
