@@ -103,6 +103,49 @@ port: `5432`
 
 You need to use the container names because docker containers can just communicate over their names. 
 
+### Run hyrise container in diffrent machine 
+
+Say you want to run the cockpit (frontend, backend, influx) on machine A with the IP `123.123.123.123` and the hyrise instances on machine B with the IP `444.444.444.444`. Then you need to run the following command on machine A:
+
+`docker-compose build --no-cache --build-arg VUE_APP_BACKEND_HOST=123.123.123.123 frontend && docker-compose up frontend, backend, influx` 
+
+On machine B you need to run: 
+
+`docker-compose up hyrise_1 hyrise_2` 
+
+You can add the hyrise instances in the frontend UI (click on database, click on add database, enter host and port) with:
+
+(hyrise_1)
+host: `444.444.444.444`
+port: `5432`
+
+and 
+
+(hyrise_2)
+host: `444.444.444.444`
+port: `6432`
+
+### Access hyrise via psql
+
+If the hyrise containers are running on your local machine run the following command to access `hyrise_1`:
+
+`psql -h 0.0.0.0 -p 5432` 
+
+and
+
+`psql -h 0.0.0.0 -p 6432`
+
+to access hyrise_2.
+
+If the hyrise instances are running on a different machine for example with the IP `123.123.123.123` run: 
+
+(To access hyrise_1)
+`psql -h 123.123.123.123 -p 5432` 
+
+(To access hyrise_2)
+`psql -h 123.123.123.123 -p 6432` 
+
+
 ### Quick fixes 
 
 * If docker throws an error with the hyrise containers, try to build it manually with: `docker image build --no-cache --tag hyrise/bp1920:hyrise ./hyrise`
