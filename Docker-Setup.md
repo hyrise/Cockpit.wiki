@@ -115,13 +115,13 @@ On machine B you need to run:
 
 You can add the hyrise instances in the frontend UI (click on database, click on add database, enter host and port) with:
 
-(hyrise_1)
+(hyrise_1)  
 host: `444.444.444.444`
 port: `5432`
 
 and 
 
-(hyrise_2)
+(hyrise_2)  
 host: `444.444.444.444`
 port: `6432`
 
@@ -139,10 +139,10 @@ to access hyrise_2.
 
 If the hyrise instances are running on a different machine for example with the IP `123.123.123.123` run: 
 
-(To access hyrise_1)
+(To access hyrise_1)  
 `psql -h 123.123.123.123 -p 5432` 
 
-(To access hyrise_2)
+(To access hyrise_2)  
 `psql -h 123.123.123.123 -p 6432` 
 
 
