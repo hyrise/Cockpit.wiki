@@ -137,7 +137,7 @@ and
 
 to access hyrise_2.
 
-If the hyrise instances are running on a different machine for example with the IP `123.123.123.123` run: 
+If the hyrise containers are running on a different machine for example with the IP `123.123.123.123` run: 
 
 (To access hyrise_1)  
 `psql -h 123.123.123.123 -p 5432` 
