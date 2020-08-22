@@ -103,7 +103,7 @@ port: `5432`
 
 You need to use the container names because docker containers can just communicate over their names. 
 
-### Run hyrise container in diffrent machine 
+### Run hyrise container on diffrent machine 
 
 Say you want to run the cockpit (frontend, backend, influx) on machine A with the IP `123.123.123.123` and the hyrise instances on machine B with the IP `444.444.444.444`. Then you need to run the following command on machine A:
 
