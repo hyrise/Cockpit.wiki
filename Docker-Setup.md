@@ -12,6 +12,11 @@ Please refer to https://docs.docker.com/docker-for-mac/install/
 ### Windows 
 Please refer to https://docs.docker.com/docker-for-windows/install/
 
+## Get the Cockpit Source Code 
+
+1. Clone the repository: `git clone https://github.com/hyrise/Cockpit.git`
+2. Enter the Cockpit directory: `cd Cockpit`
+
 ## Basic Usage 
 
 To get a better understanding of how docker is working I recommend the following training: https://training.play-with-docker.com/dev-stage1/
