@@ -94,7 +94,7 @@ If the hyrise is not running in docker you can add it in the frontend UI the nor
 host: `123.123.123.123`
 port: `1234`
 
-*Please remember: if you are using a not dockerized hyrise you need to have the cached tables in the location /usr/local/hyrise (on the machine where the hyrise is running) you can download the files via https://www.dropbox.com/s/yqw3f7ranl79swf/cached_tables.tar.xz?dl=0. You can uncompress and unpack the file with `tar -xf cached_tables.tar.xz`.*
+*Please remember: if you are using a not dockerized hyrise you need to have the cached tables in the location /usr/local/hyrise (on the machine where the hyrise is running).*
 
 If you use the hyrise in the docker containers you can add them in the fronted UI (click on database, click on add database, enter host and port) with: 
 
