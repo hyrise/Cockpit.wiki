@@ -29,7 +29,7 @@ Inside the docker setup we have five Images:
 * hyrise_1
 * hyrise_2
 
-The hyrise images are based on the same base image. 
+The Hyrise images are based on the same base image. 
 
 ### Running Setup on the local machine 
 
@@ -73,9 +73,9 @@ To stop and remove a specific container, for example, the frontend run:
 
 `docker-compose down frontend`
 
-### Build hyrise image
+### Build the Hyrise image
 
-If you use `docker-compose up`, docker will look if a hyrise image exists. If not it will pull it from docker hub. This image is optimized to run on most architectures. If you want to use an optimized hyrise for your architecture you can build the image manually. For that run:
+If you use `docker-compose up`, docker will look if a Hyrise image exists. If not it will pull it from docker hub. This image is optimized to run on most architectures. If you want to use an optimized Hyrise for your architecture you can build the image manually. For that run:
 
 `docker image build --no-cache --tag hyrise/bp1920:hyrise ./hyrise` 
 
@@ -85,18 +85,18 @@ After that you can run:
 
 to start the components.
 
-This way the hyrise will be build for the native architecture of your machine. If you want to build the hyrise optimized for a different architecture you can set the environment variable `ARCHITECTURE` in the hyrise dockerfile (`hyrise/Dockerfile`). For example you could replace `ENV ARCHITECTURE native` to `ENV ARCHITECTURE core2`. There are many other options you can use. For that please have a look at https://gcc.gnu.org/onlinedocs/gcc/x86-Options.html. 
-*Please be aware that if you chose a newer architecture than the one of your system, there is a change that the hyrise will not work.* 
+This way the Hyrise will be build for the native architecture of your machine. If you want to build the Hyrise optimized for a different architecture you can set the environment variable `ARCHITECTURE` in the Hyrise dockerfile (`hyrise/Dockerfile`). For example you could replace `ENV ARCHITECTURE native` to `ENV ARCHITECTURE core2`. There are many other options you can use. For that please have a look at https://gcc.gnu.org/onlinedocs/gcc/x86-Options.html. 
+*Please be aware that if you chose a newer architecture than the one of your system, there is a chance that the Hyrise will not work.* 
 
-### Add a hyrise in the frontend
+### Add a Hyrise instance in the frontend
 
-If the hyrise is not running in docker you can add it in the frontend UI the normal way (click on database, click on add database, enter host and port). For example, your hyrise is running at the machine with the IP `123.123.123.123` on port `1234` you can enter:
+If the Hyrise instance is not running in docker you can add it in the frontend UI the normal way (click on "database", click on "add database", enter host and port). For example, your Hyrise instance is running at the server with the IP `123.123.123.123` on port `1234` you can enter:
 host: `123.123.123.123`
 port: `1234`
 
-*Please remember: if you are using a not dockerized hyrise you need to have the cached tables in the location /usr/local/hyrise (on the machine where the hyrise is running).*
+*Please remember: if you are using a not dockerized Hyrise you need to have the cached tables in the location /usr/local/hyrise (on the machine where the Hyrise instance is running).*
 
-If you use the hyrise in the docker containers you can add them in the fronted UI (click on database, click on add database, enter host and port) with: 
+If you use the Hyrise instance in the docker containers, you can add them in the fronted UI (click on "database", click on "add database", enter host and port) with: 
 
 host: `hyrise_1`
 port: `5432`
@@ -106,11 +106,11 @@ and
 host: `hyrise_2`
 port: `5432`
 
-You need to use the container names because docker containers can just communicate over their names. 
+You need to use the container names, because docker containers can just communicate over their names. 
 
-### Run hyrise container on diffrent machine 
+### Run Hyrise container on different machine 
 
-Say you want to run the cockpit (frontend, backend, influx) on machine A with the IP `123.123.123.123` and the hyrise instances on machine B with the IP `444.444.444.444`. Then you need to run the following command on machine A:
+Say you want to run the cockpit (frontend, backend, influx) on machine A with the IP `123.123.123.123` and the Hyrise instances on machine B with the IP `444.444.444.444`. Then you need to run the following command on machine A:
 
 `docker-compose build --no-cache --build-arg VUE_APP_BACKEND_HOST=123.123.123.123 frontend && docker-compose up frontend, backend, influx` 
 
@@ -118,7 +118,7 @@ On machine B you need to run:
 
 `docker-compose up hyrise_1 hyrise_2` 
 
-You can add the hyrise instances in the frontend UI (click on database, click on add database, enter host and port) with:
+You can add the Hyrise instances in the frontend UI (click on "database", click on "add database", enter host and port) with:
 
 (hyrise_1)  
 host: `444.444.444.444`
@@ -130,9 +130,9 @@ and
 host: `444.444.444.444`
 port: `6432`
 
-### Access hyrise via psql
+### Access Hyrise via psql
 
-If the hyrise containers are running on your local machine run the following command to access `hyrise_1`:
+If the Hyrise containers are running on your local machine run the following command to access `hyrise_1`:
 
 `psql -h 0.0.0.0 -p 5432` 
 
@@ -142,7 +142,7 @@ and
 
 to access hyrise_2.
 
-If the hyrise containers are running on a different machine for example with the IP `123.123.123.123` run: 
+If the Hyrise containers are running on a different machine for example with the IP `123.123.123.123` run: 
 
 (To access hyrise_1)  
 `psql -h 123.123.123.123 -p 5432` 
@@ -153,6 +153,6 @@ If the hyrise containers are running on a different machine for example with the
 
 ### Quick fixes 
 
-* If docker throws an error with the hyrise containers, try to build it manually with: `docker image build --no-cache --tag hyrise/bp1920:hyrise ./hyrise`
-* If you have problems building the hyrise image try to reduce the threads for make: for example, if the default four threads are too many and you want to change it to two adjust ENV `ENV THREADS 4` in the docker file (in `hyrise/Dockerfile`) to ` ENV THREADS 2`.
+* If docker throws an error with the Hyrise containers, try to build it manually with: `docker image build --no-cache --tag hyrise/bp1920:hyrise ./hyrise`
+* If you have problems building the Hyrise image try to reduce the threads for make: for example, if the default four threads are too many and you want to change it to two adjust ENV `ENV THREADS 4` in the docker file (in `hyrise/Dockerfile`) to ` ENV THREADS 2`.
 * If you defined your own `.env` it could result in a failure of the docker set up (because the container will read the environment variables of a `.env` first). A quick fix is to simply create a new directory and clone the cockpit inside. Then do not create your own `.env`.  
