@@ -8,6 +8,12 @@ You have two options to setup the development environment:
 1. Clone the repository: `git clone https://github.com/hyrise/Cockpit.git`
 2. Enter the Cockpit directory: `cd Cockpit`
 
+## Get the Hyrise Database ready 
+
+Please check out the following guide: 
+
+https://github.com/hyrise/Cockpit/wiki/Hyrise-Things
+
 ## Install script 
 
 The install script will set up the development environment. Simply run: 
