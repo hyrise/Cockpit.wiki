@@ -95,7 +95,7 @@ If the Hyrise instance is not running in docker you can add it in the frontend U
 host: `123.123.123.123`
 port: `1234`
 
-*Please remember: if you are using a not dockerized Hyrise you need to have the cached tables in the location /usr/local/hyrise (on the machine where the Hyrise instance is running).*
+*Please remember: if you are using a not dockerized Hyrise you need to have the cached tables and plugins in the right location /usr/local/hyrise (on the machine where the Hyrise instance is running). On how to create the tables and plugins have a look at https://github.com/hyrise/Cockpit/wiki/Hyrise-Things*
 
 If you use the Hyrise instance in the docker containers, you can add them in the fronted UI (click on "database", click on "add database", enter host and port) with: 
 
