@@ -135,6 +135,7 @@ If you want to run the pre-commit hooks manually without commiting, simply run:
 pipenv run pre-commit
 ```
 
+*The hooks will run on all files that you added via `git add`.*
 ### Frontend setup 
 
 The frontend part uses the Vue Composition API (https://composition-api.vuejs.org/), TypeScript (https://www.typescriptlang.org/) and Vuetify as Material Design Framework (https://vuetifyjs.com/de-DE/).
