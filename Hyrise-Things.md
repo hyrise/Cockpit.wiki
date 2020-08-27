@@ -23,7 +23,7 @@ First you need to install all dependencies and setup the makefiles:
 
 ### Docker setup
 
-You can simply pull a docker image with a hyrise and all needed tables inside. The dockerfiles builds automated the tables the exact way like described in the following parts of the guide. For that please have a look at https://github.com/hyrise/Cockpit/wiki/Docker-Setup#build-the-hyrise-image
+You can simply pull a docker image with a hyrise and all needed tables and plugins inside. The dockerfiles builds automated the tables and plugins the exact way like described in the following parts of this guide. For more detailed information please refer to https://github.com/hyrise/Cockpit/wiki/Docker-Setup#build-the-hyrise-image .
 
 ## Building Tables 
 
