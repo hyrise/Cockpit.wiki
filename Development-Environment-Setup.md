@@ -18,6 +18,10 @@ It will install all packages (python, node) and set up a pipenv (https://github.
 
 ## Install manually 
 
+First of all, you need to set up an influx database: 
+
+https://docs.influxdata.com/influxdb/v1.8/introduction/install/
+
 ### Backend setup
 
 You may need to install a different python version (`3.8.5`, e.g. using [`pyenv`](https://github.com/pyenv/pyenv#installation)).
