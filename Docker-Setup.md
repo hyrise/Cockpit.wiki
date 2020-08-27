@@ -86,6 +86,7 @@ After that you can run:
 to start the components.
 
 This way the Hyrise will be build for the native architecture of your machine. If you want to build the Hyrise optimized for a different architecture you can set the environment variable `ARCHITECTURE` in the Hyrise dockerfile (`hyrise/Dockerfile`). For example you could replace `ENV ARCHITECTURE native` to `ENV ARCHITECTURE core2`. There are many other options you can use. For that please have a look at https://gcc.gnu.org/onlinedocs/gcc/x86-Options.html. 
+The build process will automatically generate the needed Tables (for TPCC, TPCH,...) inside the image. So you don't need to worry about it. 
 *Please be aware that if you chose a newer architecture than the one of your system, there is a chance that the Hyrise will not work.* 
 
 ### Add a Hyrise instance in the frontend
