@@ -14,7 +14,11 @@ The install script will set up the development environment. Simply run:
 
 `./install_dependencies_development.sh `
 
-It will install all packages (python, node) and set up a pipenv (https://github.com/pypa/pipenv).
+After you run the script you need to restart the session. For that run:
+
+`exec "$SHELL"`
+
+The script will install all packages (python, node) and set up a pipenv (https://github.com/pypa/pipenv).
 
 ## Install manually 
 
