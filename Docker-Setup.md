@@ -149,7 +149,17 @@ If the Hyrise containers are running on a different machine for example with the
 `psql -h 123.123.123.123 -p 5432` 
 
 (To access hyrise_2)  
-`psql -h 123.123.123.123 -p 6432` 
+`psql -h 123.123.123.123 -p 6432`
+
+### Push hyrise image to Docker HUB 
+
+If you have access to the hyrise Docker HUB you can update the hyrise image and push it to it. For that please set the architecture environment variable in the docker file (`hyrise/Dockerfile`) to  `ENV ARCHITECTURE core2`. Then you can build the new hyrise image by running: 
+
+`docker image build --no-cache --tag hyrise/bp1920:hyrise ./hyrise` 
+
+After that you can push it to docker hub:
+
+`docker image push hyrise/bp1920:hyrise`
 
 
 ### Quick fixes 
