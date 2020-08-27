@@ -36,7 +36,7 @@ To run the Cockpit you need to have the tables that are relevant for the benchma
 * TPCC SF 5
 * JOB SF 1
 
-### Manually build tables 
+### Manually build tables (Native Setup)
 
 You need to execute the following commands on the machine where the hyrise is running: 
 
@@ -66,7 +66,7 @@ To build the TPCC tables you need to use the hyriseConsole. in the same folder w
 Now you should have the files in `/usr/local/hyrise/cached_tables`.  
 *Please make sure the `/usr/local/hyrise/cached_tables` directory exists before building the TPCC tables*
 
-## Building Plugins 
+## Building Plugins (Native Setup)
 
 The Plugin need to be in the location `/usr/local/hyrise/lib/` on the same machine where the hyrise is running. To build the plugins please run: 
 
