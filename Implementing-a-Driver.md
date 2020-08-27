@@ -98,7 +98,7 @@ return {
 	...
 }
 ```
-
+The convention is that all binary tables are at the location `/usr/local/hyrise/cached_tables` on the machine the hyrise is running. If you implement a driver please update the dockerfile (it needs to build al necessary binary tables) and the guide https://github.com/hyrise/Cockpit/wiki/Hyrise-Things on how to build the binary tables. 
 
 ### get_delete_queries(scalefactor) -> Dict
 
