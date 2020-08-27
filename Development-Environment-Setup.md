@@ -258,3 +258,14 @@ npm start
 ```
 
 The server runs at `http://127.0.0.1:3000/` per default. To connect to this server in your frontend app, replace the backendUrl in the top level `config.ts`. To run all tests against this server execute `npm run test:e2e:stubless` or `test:e2e:headless:stubless`.
+
+## Quick Fix
+
+### Backend 
+
+If you change something in the `setup.py` for example add a new console script please run: 
+
+1. `pipenv --rm`
+2. `pipenv --three install`
+3. `pipenv update --clear`
+4. `pipenv sync --dev`
