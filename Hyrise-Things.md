@@ -43,7 +43,7 @@ You need to execute the following commands on the machine where the hyrise is ru
 #### Build TPCH, TPCDS, JOB
 
 1. Create the directory: `mkdir -p /usr/local/hyrise/cached_tables`
-2. Enter hyrise root dir: `path_to_hyrise_dir\hyrise`
+2. Enter hyrise root dir: `path_to_hyrise_dir/hyrise`
 3. Build TPCH binarie tables: `./cmake-build-release/hyriseBenchmarkTPCH --scale 1  --runs 0 && ./cmake-build-release/hyriseBenchmarkTPCH --scale 0.1  --runs 0`
 4. Build TPCDS binarie tables: `./cmake-build-release/hyriseBenchmarkTPCDS --scale 1  --runs 0`
 5. Build JoinOrder binarie tables: `./cmake-build-release/hyriseBenchmarkJoinOrder  --runs 0` *(This could take a while)*
@@ -60,7 +60,7 @@ You need to execute the following commands on the machine where the hyrise is ru
 
 To build the TPCC tables you need to use the hyriseConsole. in the same folder where the hyriseConsole is you need to create two sql files. You can find these files in the Cockpit repository under `Cocckpit/hyrise`. You need to copy these files  (tpcc_table_generation_sf_1.sql, tpcc_table_generation_sf_5.sql) in the folder where the `hyriseConsole` executable lies `path_to_hyrise_dir\hyrise\cmake-build-release`. Then run:
 
-1. Enter hyrise release dir: `path_to_hyrise_dir\hyrise\cmake-build-release`
+1. Enter hyrise release dir: `path_to_hyrise_dir/hyrise/cmake-build-release`
 2. Build TPCC binaries: `./hyriseConsole tpcc_table_generation_sf_1.sql &&  ./hyriseConsole tpcc_table_generation_sf_5.sql` 
 
 Now you should have the files in `/usr/local/hyrise/cached_tables`.  
@@ -70,6 +70,6 @@ Now you should have the files in `/usr/local/hyrise/cached_tables`.
 
 The Plugin need to be in the location `/usr/local/hyrise/lib/` on the same machine where the hyrise is running. To build the plugins please run: 
 
-1. Enter hyrise release dir: `path_to_hyrise_dir\hyrise\cmake-build-release`
+1. Enter hyrise release dir: `path_to_hyrise_dir/hyrise/cmake-build-release`
 2. Build Plugins: `make CompressionPlugin ClusteringPlugin IndexSelectionPlugin`
 3. Copy Plugins to the right location: `cp lib/libClusteringPlugin.so lib/libCompressionPlugin.so lib/libIndexSelectionPlugin.so /usr/local/hyrise/lib/`
