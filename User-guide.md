@@ -1,6 +1,6 @@
 # User guide
 The following user guide describes how to use the Hyrise Cockpit.  
-Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-Cockpits.
+
 ## Contents
 ### Databasesettings
 * [Add a database](#Add-a-database)
