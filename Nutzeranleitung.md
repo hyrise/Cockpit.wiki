@@ -110,46 +110,47 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 ![Workload Detaileinstellungen](https://user-images.githubusercontent.com/38442947/88636750-9d9c1300-d0b9-11ea-97c5-22a2c9f71b58.png)
 **Be aware, if you started your workload with a high frequency it is possible that the queue with all the queries that the worker uses to send the request to the database is very large. The new distribution of the queries defined by the new workload setting will take action until all queries from the time before the change of the settings are processed by the worker. All queries a process in LIFO. If you want to let the new distribution take immediate effect you need to restart the workload.**
 
-## Bearbeiten der angezeigten Metriken
-* Je nachdem welche Monitoringseite (Overview, Comparison und Workload Analysis) gerade geöffnet ist, kann diese durch drücken auf das Zahnrad bearbeitet werden:
+## Edit the displayed metrics
+* Depending on which monitoring page (Overview, Comparison, and Workload Analysis) is currently open, it can be edited by pressing the gear:
 ![Monitoringseiten](https://user-images.githubusercontent.com/38442947/88638946-7561e380-d0bc-11ea-96ae-bdb2d91e21a3.png)
-* Für die jeweilige Seite können hier die Metriken durch drücken auf das 'Auge' an- und abgewählt werden:
+* For the respective page, the metrics can be selected and deselected by pressing the 'eye':
 ![Workload Metriken](https://user-images.githubusercontent.com/38442947/88639232-d5588a00-d0bc-11ea-85f3-e34de0f7af45.png)
 
-## Bearbeiten der angezeigten Datenbanken
-* Je nachdem welche Monitoringseite (Overview, Comparison und Workload Analysis) gerade geöffnet ist, kann diese durch drücken auf das Zahnrad bearbeitet werden:
+## Edit the displayed databases
+* Depending on which monitoring page (Overview, Comparison, and Workload Analysis) is currently open, it can be edited by pressing the gear:
 ![Monitoringseiten](https://user-images.githubusercontent.com/38442947/88638946-7561e380-d0bc-11ea-96ae-bdb2d91e21a3.png)
-* Für die jeweilige Seite können hier die Datenbanken durch drücken auf das 'Auge' an- und abgewählt werden:
+* For the respective page, the databases can be selected and deselected by pressing the 'eye':
 ![Workload Metriken](https://user-images.githubusercontent.com/38442947/88639232-d5588a00-d0bc-11ea-85f3-e34de0f7af45.png)
 
-## Einstellen der kontinuierlichen Zeit und Aktualisierungsintervalle
-* Je nachdem welche Monitoringseite (Overview, Comparison und Workload Analysis) gerade geöffnet ist, kann diese durch drücken auf das Zahnrad bearbeitet werden:
+## Setting the continuous-time and update intervals
+* Depending on which monitoring page (Overview, Comparison, and Workload Analysis) is currently open, it can be edited by pressing the gear:
 ![Monitoringseiten](https://user-images.githubusercontent.com/38442947/88638946-7561e380-d0bc-11ea-96ae-bdb2d91e21a3.png)
-* Hier den Reiter 'Time Range' auswählen:
+* Select the 'Time Range' tab:
 ![Zeit Reiter](https://user-images.githubusercontent.com/38442947/88639734-63cd0b80-d0bd-11ea-965a-48d268c903e1.png)
-* Der beobachtete Zeitraum kann durch das 'Observed Time Range'-Dropdown auf den gewünschten Wert gesetzt werden:
+* The observed period can be set to the desired value using the 'Observed Time Range' dropdown:
 ![image](https://user-images.githubusercontent.com/38442947/88640290-10a78880-d0be-11ea-83c9-b11b42310549.png)
-* Das Aktualisierungsintervall kann durch das 'Aggregation Interval'-Dropdown gesetzt werden (die möglichen Intervalle unterscheiden sich je nach beobachteten Zeitraum):
+*The update interval can be set through the 'Aggregation Interval' dropdow (the possible intervals differ depending on the observed period):
 ![Aktualisierungsintervall](https://user-images.githubusercontent.com/38442947/88640426-40569080-d0be-11ea-8187-e82e871e07ff.png)
-* Wenn aktuell eine statische Abfrage ausgeführt wird, dann muss 'SET CONTINUOUS TIME RANGE' gedrückt werden(sonst geschieht die Aktualisierung automatisch):
+* If a static query is currently being carried out, then 'SET CONTINUOUS TIME RANGE' must be pressed (otherwise, the update happens automatically):
 ![image](https://user-images.githubusercontent.com/38442947/88643062-86612380-d0c1-11ea-9fbf-52a958bac87d.png)
-* Der grüne Punkt hinter 'Continuous Range' zeigt, ob aktuell eine kontinuierliche Abfrage der Datenbankdaten geschieht (Kontinuierlich bedeutet, dass die Daten in regelmäßigen Abständen aktualisiert werden): 
+* The green point behind 'Continuous Range' shows whether a continuous query of the database data is currently taking place (
+Continuous means that the data is updated at regular intervals): 
 ![laufende kontinuierliche Abfrage](https://user-images.githubusercontent.com/38442947/88639923-9d9e1200-d0bd-11ea-97e5-df7e2206414c.png)
 
-## Einstellen von statischen Zeiträumen
-* Je nachdem welche Monitoringseite (Overview, Comparison und Workload Analysis) gerade geöffnet ist, kann diese durch drücken auf das Zahnrad bearbeitet werden:
+## Setting static time periods
+* Depending on which monitoring page (Overview, Comparison, and Workload Analysis) is currently open, it can be edited by pressing the gear:
 ![Monitoringseiten](https://user-images.githubusercontent.com/38442947/88638946-7561e380-d0bc-11ea-96ae-bdb2d91e21a3.png)
-* Hier den Reiter 'Time Range' auswählen:
+* Select the 'Time Range' tab:
 ![Zeit Reiter](https://user-images.githubusercontent.com/38442947/88639734-63cd0b80-d0bd-11ea-965a-48d268c903e1.png)
-* Unten zur Seite zur Bearbeitung von statischen Zeiträumen wechseln:
+* Switch to the page for editing static periods below:
 ![satischer Reiter](https://user-images.githubusercontent.com/38442947/88641035-f3bf8500-d0be-11ea-8d10-24ad5606958d.png)
-* Start- und Enddatum mit jeweiligen Zeitpunkt angeben(diese müssen in der Vergangenheit liegen):
+* Specify start and end date and time (these must be in the past):
 ![Zeit auswählen](https://user-images.githubusercontent.com/38442947/88641446-83fdca00-d0bf-11ea-9ac5-da92d5abaabe.png)
-* Intervall für die Aggregation der Punkte angeben:
+* Specify the interval for aggregating the points:
 ![statisches Aktualisierungsintervall](https://user-images.githubusercontent.com/38442947/88641702-db9c3580-d0bf-11ea-959b-9086d5e7902a.png)
-* 'SET STATIC TIME RANGE' drücken:
+* click 'SET STATIC TIME RANGE':
 ![statisches Intervall senden](https://user-images.githubusercontent.com/38442947/88642648-09ce4500-d0c1-11ea-9e98-160073c11776.png)
-* Der grüne Punkt hinter 'Static Range' zeigt, dass aktuell statische Diagramme angezeigt werden(statische Diagramme aktualisieren sich nicht automatisch)
+* The green point behind 'Static Range' shows that static diagrams are currently being displayed (static diagrams do not update automatically) 
 ![laufende statische Abfrage](https://user-images.githubusercontent.com/38442947/88642897-53b72b00-d0c1-11ea-884d-c320c8bb8349.png)
 
 
