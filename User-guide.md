@@ -25,19 +25,23 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 
 ## Add a database
 * Press the field to display the database list:
-![Feld für Datenbanken](https://user-images.githubusercontent.com/38442947/88585559-83c7e500-d053-11ea-838a-f0a00983277c.png)
+<img src="https://user-images.githubusercontent.com/38442947/88585559-83c7e500-d053-11ea-838a-f0a00983277c.png" height="96" width="192">
+
 * Press the button to add a database:
-![Datenbank hinzufügen](https://user-images.githubusercontent.com/38442947/88585794-cc7f9e00-d053-11ea-8cf7-5e2748fe273c.png)
+<img src="https://user-images.githubusercontent.com/38442947/88585794-cc7f9e00-d053-11ea-8cf7-5e2748fe273c.png" height="48" width="96">
+
 * Enter the data. The database id is used directly by the host. You can still manually change it to your preference. How exactly the host must be specified is determined by the network configuration. For example, if a Hyrise instance is running on the machine `123.123.123.123` on port `1234`, you would need to add `123.123.123.123` in the host field and `1234` in the port field. If you added the host and port you can also select the number of workers. A worker is a process that sends the queries from a workload to the hyrise. More workers mean more pressure on the hyrise. But be aware that workers cost system resources and sometimes just a few workers are enough. After you selected the number of workers click on the 'Save' button:
-![Datenbank Dialog](https://user-images.githubusercontent.com/38442947/88586168-56c80200-d054-11ea-94ad-f96282c293fd.png)
+<img src="https://user-images.githubusercontent.com/38442947/88586168-56c80200-d054-11ea-94ad-f96282c293fd.png" height="300" width="600">
 
 ## Delete a database
 * Press the field to display the database list:
-![Feld für Datenbanken](https://user-images.githubusercontent.com/38442947/88585559-83c7e500-d053-11ea-838a-f0a00983277c.png)
+<img src="https://user-images.githubusercontent.com/38442947/88585559-83c7e500-d053-11ea-838a-f0a00983277c.png" height="96" width="192">
+
 * Click the delete symbol:
-![Datenbank Ansicht](https://user-images.githubusercontent.com/38442947/88587197-db675000-d055-11ea-90af-ffcd54c3cbe8.png)
+<img src="https://user-images.githubusercontent.com/38442947/88587197-db675000-d055-11ea-90af-ffcd54c3cbe8.png" height="48" width="250">
+
 * Click the 'Remove' button:
-![Remove Dialog](https://user-images.githubusercontent.com/38442947/88587329-149fc000-d056-11ea-8d1f-eae9c59af873.png)
+<img src="https://user-images.githubusercontent.com/38442947/88587329-149fc000-d056-11ea-8d1f-eae9c59af873.png" height="300" width="600">
 
 ## Send an SQL query
 * Press the field to display the database list:
