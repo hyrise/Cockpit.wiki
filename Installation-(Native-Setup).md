@@ -73,10 +73,11 @@ Last but not least reset the path to the frontend:
 
 To install the frontend run:   
 
-```cd hyrisecockpit/frontend \
-		&& npm install --no-optional 
-		&& npm audit fix 
-		&& npm run build:min
+```
+cd hyrisecockpit/frontend \
+    && npm install --no-optional 
+    && npm audit fix 
+    && npm run build:min
 ```
 
 ## Start the cockpit  
