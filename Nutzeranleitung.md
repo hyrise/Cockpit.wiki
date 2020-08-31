@@ -1,63 +1,64 @@
-# Nutzeranleitung
+# User guide
+The following user guide describes how to use the Hyrise Cockpit.  
 Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-Cockpits.
-## Inhaltsverzeichnis
-### Datenbankeinstellungen
-* [Hinzufügen einer Datenbank](#Hinzufügen-einer-Datenbank)
-* [Löschen einer Datenbank](#Löschen-einer-Datenbank)
-* [SQL-Anfrage senden](#SQL-Anfrage-senden)
+## Contents
+### Databasesettings
+* [Add a database](#Add-a-database)
+* [Delete a database](#delete-a-database)
+* [Send an SQL query](#send-an-sql-query)
 ### Plugins
-* [Plugins aktivieren und deaktivieren](#Plugins-aktivieren-und-deaktivieren)
-* [Einstellung eines Plugins ändern](#Einstellung-eines-Plugins-ändern)
-* [Abrufen der Plugin-Logs in der Pluginübersicht](#Abrufen-der-Plugin-Logs-in-der-Pluginübersicht)
-* [Abrufen der Plugin-Logs in den Diagrammen](#Abrufen-der-Plugin-Logs-in-den-Diagrammen)
-### Workload Bedienung
-* [Laden und Entfernen von Daten in die Datenbanken](#Laden-und-Entfernen-von-Daten-in-die-Datenbanken)
-* [Workload starten](#Workload-starten)
-* [Workload beenden](#Workload-beenden)
-* [Laufenden Workload bearbeiten](#Laufenden-Workload-bearbeiten)
-### Einstellung Monitoringseiten
-* [Bearbeiten der angezeigten Metriken](#Bearbeiten-der-angezeigten-Metriken)
-* [Bearbeiten der angezeigten Datenbanken](#Bearbeiten-der-angezeigten-Datenbanken)
-* [Einstellen der kontinuierlichen Zeit- und Aktualisierungsintervalle](#Einstellen-der-kontinuierlichen-Zeit-und-Aktualisierungsintervalle)
-* [Einstellen von statischen Zeiträumen](#Einstellen-von-statischen-Zeiträumen)
+* [Activate and deactivate plugins](#activate-and-deactivat-plugins)
+* [Chanage settings of a plugin](#change-settings-of-a-plugin)
+* [Get the plugin-Logs inside of the plugins overview](#get-the-Plugin-Logs-inside-of-the-plugins-overview)
+* [Get the plugin-Logs inside of the diagrammen](#get-the-Plugin-Logs-inside-of-the-diagrammen)
+### Workload settings
+* [Loading and unloading of data into the database](#loading-an-unloading-of-data-into-the-database)
+* [Start a workload](#Start-a-workload)
+* [End a workload](#end-a-workload)
+* [Change a running workload](#Change-a-running-workload)
+### Settings of the monitoring entities 
+* [Edit the displayed metrics](#Edit-the-displayed-metrics)
+* [Edit the displayed databases](#Edit-the-displayed-databases)
+* [Setting the continuous time and update intervals](#Setting-the-continuous-time-and-update-intervals)
+* [Setting static time periods](#Setting-static-time-periods)
 
 
-## Hinzufügen einer Datenbank
-* Feld zum Anzeigen der Datenbankliste drücken:
+## Add a database
+* Press the field to display the database list:
 ![Feld für Datenbanken](https://user-images.githubusercontent.com/38442947/88585559-83c7e500-d053-11ea-838a-f0a00983277c.png)
-* Knopf zum Hinzufügen einer Datenbank drücken:
+* Press the button to add a database:
 ![Datenbank hinzufügen](https://user-images.githubusercontent.com/38442947/88585794-cc7f9e00-d053-11ea-8cf7-5e2748fe273c.png)
-* Daten eingeben. Die DatenbankId wird dabei direkt vom Host übernommen, kann aber auch individuell angepasst werden. Wie genau der Host angegeben werden muss, wird durch die Netzwerkkonfiguration festgelegt. Zuletzt auf 'Save' drücken:
+* Enter the data. The database id is used directly by the host. You can still manually change it to your preference. How exactly the host must be specified is determined by the network configuration. For example, if a Hyrise instance is running on the machine `123.123.123.123` on port `1234`, you would need to add `123.123.123.123` in the host field and `1234` in the port field. If you added the host and port you can also select the number of workers. A worker is a process that sends the queries from a workload to the hyrise. More workers mean more pressure on the hyrise. But be aware that workers cost system resources and sometimes just a few workers are enough. After you selected the number of workers click on the 'Save' button:
 ![Datenbank Dialog](https://user-images.githubusercontent.com/38442947/88586168-56c80200-d054-11ea-94ad-f96282c293fd.png)
 
-## Löschen einer Datenbank
-* Feld zum Anzeigen der Datenbankliste drücken:
+## Delete a database
+* Press the field to display the database list:
 ![Feld für Datenbanken](https://user-images.githubusercontent.com/38442947/88585559-83c7e500-d053-11ea-838a-f0a00983277c.png)
-* Löschen-Symbol drücken:
+* Click the delete symbol:
 ![Datenbank Ansicht](https://user-images.githubusercontent.com/38442947/88587197-db675000-d055-11ea-90af-ffcd54c3cbe8.png)
-* Durch 'Remove' bestätigen:
+* Click the 'Remove' button:
 ![Remove Dialog](https://user-images.githubusercontent.com/38442947/88587329-149fc000-d056-11ea-8d1f-eae9c59af873.png)
 
-## SQL-Anfrage senden
-* Feld zum Anzeigen der Datenbankliste drücken:
+## Send an SQL query
+* Press the field to display the database list:
 ![Feld für Datenbanken](https://user-images.githubusercontent.com/38442947/88585559-83c7e500-d053-11ea-838a-f0a00983277c.png)
-* Sql-Button drücken:
+* Click the Sql-Button:
 ![Datenbank Ansicht](https://user-images.githubusercontent.com/38442947/88587197-db675000-d055-11ea-90af-ffcd54c3cbe8.png)
-* SQL-Anfrage eingeben und mit "send query" an die Datenbank senden:
+* Enter the SQL query and click "send query" to send it to the database:
 ![SQl-Dialog](https://user-images.githubusercontent.com/38442947/88587898-fd150700-d056-11ea-95a7-9f6c58dc5e98.png)
-* Das Ergebnis kann anschließend eingesehen werden:
+* After the SQL query is processed you can see the results of it:
 ![SQL-Ergebnis](https://user-images.githubusercontent.com/38442947/88588184-6eed5080-d057-11ea-9bc6-3b3522992674.png)
 
-## Plugins aktivieren und deaktivieren
-* Feld zum Anzeigen der Pluginübersicht drücken:
+## Activate and deactivate plugins
+* Press the field to display the plugin overview:
 ![Feld für Pluginübersicht](https://user-images.githubusercontent.com/38442947/88625923-fc599080-d0a9-11ea-9f25-b35eb548bbfb.png)
-* Gewünschtes Plugin durch drücken auf den Schalter aktivieren deaktivieren (das Plugin Fenster kann frei bewegt werden):
+* Activate or deactivate the desired plugin by pressing the switch (The plugin window can be moved freely):
 ![Plugin Dialog](https://user-images.githubusercontent.com/38442947/88626111-58241980-d0aa-11ea-8f9a-463c6aa421e0.png)
 
-## Einstellung eines Plugins ändern
-* Feld zum Anzeigen der Pluginübersicht drücken:
+## Chanage settings of a plugin](#change-settings-of-a-plugin
+* Press the field to display the plugin overview:
 ![Feld für Pluginübersicht](https://user-images.githubusercontent.com/38442947/88625923-fc599080-d0a9-11ea-9f25-b35eb548bbfb.png)
-* Durch drücken auf das Zahnrad bei einem aktivierten Plugin werde alle möglichen Einstellungen angezeigt:
+* By pressing the gearwheel when the plugin is activated, all possible settings are displayed:
 ![Plugin Ansicht](https://user-images.githubusercontent.com/38442947/88626395-d97bac00-d0aa-11ea-9170-d1a9bc2cd57a.png)
 * Die Plugin Einstellungen können durch Eingabe und Senden mithilfe von 'Save' geändert werden. Zusätzlich kann durch Hovern über das 'Fragezeichenfeld' eine Erklärung der Einstellung dargestellt werden:
 ![Plugin Einstellungen Ansicht](https://user-images.githubusercontent.com/38442947/88626555-1d6eb100-d0ab-11ea-8e2f-609fbfd64b41.png)
