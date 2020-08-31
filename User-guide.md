@@ -45,13 +45,16 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 
 ## Send an SQL query
 * Press the field to display the database list:
-![Feld für Datenbanken](https://user-images.githubusercontent.com/38442947/88585559-83c7e500-d053-11ea-838a-f0a00983277c.png)
+<img src="https://user-images.githubusercontent.com/38442947/88585559-83c7e500-d053-11ea-838a-f0a00983277c.png" height="96" width="192">
+
 * Click the Sql-Button:
-![Datenbank Ansicht](https://user-images.githubusercontent.com/38442947/88587197-db675000-d055-11ea-90af-ffcd54c3cbe8.png)
+<img src="https://user-images.githubusercontent.com/38442947/88587197-db675000-d055-11ea-90af-ffcd54c3cbe8.png" height="48" width="250">
+
 * Enter the SQL query and click "send query" to send it to the database:
-![SQl-Dialog](https://user-images.githubusercontent.com/38442947/88587898-fd150700-d056-11ea-95a7-9f6c58dc5e98.png)
+<img src="https://user-images.githubusercontent.com/38442947/88587898-fd150700-d056-11ea-95a7-9f6c58dc5e98.png" height="200" width="500">
+
 * After the SQL query is processed you can see the results of it:
-![SQL-Ergebnis](https://user-images.githubusercontent.com/38442947/88588184-6eed5080-d057-11ea-9bc6-3b3522992674.png)
+<img src="https://user-images.githubusercontent.com/38442947/88588184-6eed5080-d057-11ea-9bc6-3b3522992674.png" height="100" width="400">
 
 ## Activate and deactivate plugins
 * Press the field to display the plugin overview:
