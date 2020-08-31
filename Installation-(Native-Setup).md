@@ -67,7 +67,9 @@ After that deactivate the environment since all python packages are installed:
 
 Last but not least reset the path to the frontend:  
 
-`sed -i "s:$PWD/hyrisecockpit/frontend:hyrisecockpit/frontend:g" hyrisecockpit/run.py`
+`sed -i "s:$PWD/hyrisecockpit/frontend:hyrisecockpit/frontend:g" hyrisecockpit/run.py`  
+
+*While installing the Module python copies all python files to the package directory. That is the reason why we need to set the frontend path to an absolute path in the `hyrisecockpit/run.py` file. After the module is installed we can reset the path so it is more consistent with the file inside the repository.*
 
 #### Install frontend 
 
