@@ -58,7 +58,7 @@ You need to execute the following commands on the machine where the hyrise is ru
 
 #### Build TPCC
 
-To build the TPCC tables you need to use the hyriseConsole. in the same folder where the hyriseConsole is you need to create two sql files. You can find these files in the Cockpit repository under `Cocckpit/hyrise`. You need to copy these files  (tpcc_table_generation_sf_1.sql, tpcc_table_generation_sf_5.sql) in the folder where the `hyriseConsole` executable lies `path_to_hyrise_dir\hyrise\cmake-build-release`. Then run:
+To build the TPCC tables you need to use the hyriseConsole. in the same folder where the hyriseConsole is you need to create two sql files. You can find these files in the Cockpit repository under `Cocckpit/hyrise`. You need to copy these files  (tpcc_table_generation_sf_1.sql, tpcc_table_generation_sf_5.sql) in the folder where the `hyriseConsole` executable lies `path_to_hyrise_dir/hyrise/cmake-build-release`. Then run:
 
 1. Enter hyrise release dir: `path_to_hyrise_dir/hyrise/cmake-build-release`
 2. Build TPCC binaries: `./hyriseConsole tpcc_table_generation_sf_1.sql &&  ./hyriseConsole tpcc_table_generation_sf_5.sql` 
