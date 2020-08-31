@@ -10,7 +10,7 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 * [Activate and deactivate plugins](#activate-and-deactivat-plugins)
 * [Chanage settings of a plugin](#change-settings-of-a-plugin)
 * [Get the plugin-Logs inside of the plugins overview](#get-the-Plugin-Logs-inside-of-the-plugins-overview)
-* [Get the plugin-Logs inside of the diagrammen](#get-the-Plugin-Logs-inside-of-the-diagrammen)
+* [Get the plugin-Logs inside of the diagrams](#get-the-Plugin-Logs-inside-of-the-diagrams)
 ### Workload settings
 * [Loading and unloading of data into the database](#loading-an-unloading-of-data-into-the-database)
 * [Start a workload](#Start-a-workload)
@@ -60,54 +60,55 @@ Die folgende Anleitung beschreibt wichtige Prozesse in der Bedienung des Hyrise-
 ![Feld für Pluginübersicht](https://user-images.githubusercontent.com/38442947/88625923-fc599080-d0a9-11ea-9f25-b35eb548bbfb.png)
 * By pressing the gearwheel when the plugin is activated, all possible settings are displayed:
 ![Plugin Ansicht](https://user-images.githubusercontent.com/38442947/88626395-d97bac00-d0aa-11ea-9170-d1a9bc2cd57a.png)
-* Die Plugin Einstellungen können durch Eingabe und Senden mithilfe von 'Save' geändert werden. Zusätzlich kann durch Hovern über das 'Fragezeichenfeld' eine Erklärung der Einstellung dargestellt werden:
+* You can change the plugin settings and click 'Save'. Moreover, you can get an explanation for all the settings by hovering over the 'question mark':
 ![Plugin Einstellungen Ansicht](https://user-images.githubusercontent.com/38442947/88626555-1d6eb100-d0ab-11ea-8e2f-609fbfd64b41.png)
 
-## Abrufen der Plugin-Logs in der Pluginübersicht
-* Feld zum Anzeigen der Pluginübersicht drücken:
+## Get the plugin-Logs inside of the plugins overview
+* Press the field to display the plugin overview:
 ![Feld für Pluginübersicht](https://user-images.githubusercontent.com/38442947/88625923-fc599080-d0a9-11ea-9f25-b35eb548bbfb.png)
-* Durch drücken auf 'plugin log messages' kann die Anzeige erweitert werden:
+* By pressing on 'plugin log messages' the display can be expanded:
 ![Plugin Dialog](https://user-images.githubusercontent.com/38442947/88626111-58241980-d0aa-11ea-8f9a-463c6aa421e0.png)
-* Das Textfeld für die Logs aktualisiert sich selbständig und ist scrollbar:
+* The text field of the logs updates itself and can be scrolled:
 ![Plugin Log Nachrichten](https://user-images.githubusercontent.com/38442947/88633274-0c2aa200-d0b5-11ea-9fb6-f535599cb312.png)
 
-## Abrufen der Plugin Logs in den Diagrammen
-* Lognachrichten werden als graue Balken zum Zeitpunkt ihres Auftretens in die Liniendiagramme gezeichnet:
+## Get the plugin-Logs inside of the diagrams
+* Log messages are drawn as gray bars in the line graphs at the time they occur:
 ![Diagramm](https://user-images.githubusercontent.com/38442947/88633654-9410ac00-d0b5-11ea-816a-2a8149a484ff.png)
-* Diese Linien können angeklickt werden, was die jeweilige Lognachricht anzeigt(diese sind frei beweglich und können durch das 'x' geschlossen werden): 
+* If you click on these lines you get the log message displayed. (You can move these log messages freely and can close them by pressing 'x'): 
 ![Plugin Popup](https://user-images.githubusercontent.com/38442947/88633921-f5387f80-d0b5-11ea-8c8e-11d436652a10.png)
 
-## Laden und Entfernen von Daten in die Datenbanken
-* Feld für die Workloadeinstellungen drücken:
+## Loading and unloading of data into the database
+* Click the field for the workload settings:
 ![Feld für Workloadeinstellungen](https://user-images.githubusercontent.com/38442947/88635466-f8cd0600-d0b7-11ea-8884-4feac07ea336.png)
-* In den Workloadeinstellungen die gewünschten Daten wählen oder abwählen(TCP-H 0.1 ist per default vorgeladen):
+* Select in the workload setting the data you want to load. The data consists of the binary tables for the selected workload/benchmark:
 ![Daten laden](https://user-images.githubusercontent.com/38442947/88635676-39c51a80-d0b8-11ea-9559-0bf74a4b8d7a.png)
 
-## Workload starten
-* Feld für die Workloadeinstellungen drücken:
+## Start a workload
+* Click the field for the workload settings:
 ![Feld für Workloadeinstellungen](https://user-images.githubusercontent.com/38442947/88635466-f8cd0600-d0b7-11ea-8884-4feac07ea336.png)
-* Daten für den jeweiligen Workload laden, da sonst das Starten des Workloads nicht möglich ist:
+* First you need to load the data (binary tables) for the workload you want to run. If you want to run a mix of workloads (for example TPC-H and TPC-DS) you need to load for every workload the data. Otherwise, no binary tables are loaded and a start is not possible:
 ![Daten laden](https://user-images.githubusercontent.com/38442947/88635676-39c51a80-d0b8-11ea-9559-0bf74a4b8d7a.png)
-* Workload auswählen und die jeweilige Anzahl von Anfragen pro Sekunde, die an die Datenbank gesendet werden, wählen(Eingabe per Zahl oder Schieberegler). Anschließend auf 'Play' drücken: 
+* Select the workload (or workloads) and define the number of requests per second that should be sent to every database. For that, you can enter a number or change the slider. Subsequently, click on 'Play': 
 ![Workload Dialog](https://user-images.githubusercontent.com/38442947/88636138-cf60aa00-d0b8-11ea-8173-d5a9dd702731.png)
-* Bei laufenden Workload färbt sich der 'Play'-Knopf grün:
+* If a workload is running the 'Play'-Button is green:
 ![Workload läuft Dialog](https://user-images.githubusercontent.com/38442947/88636367-177fcc80-d0b9-11ea-9fcd-ed827d329e17.png)
 
-## Workload beenden
-* Feld für die Workloadeinstellungen drücken:
+## End a workload
+* Click the field for the workload settings:
 ![Feld für Workloadeinstellungen](https://user-images.githubusercontent.com/38442947/88635466-f8cd0600-d0b7-11ea-8884-4feac07ea336.png)
-* Bei laufenden Workload ist der 'Play'-Knopf grün gefärbt, jetzt kann Stopp gedrückt werden (löscht alle anfragen in der Warteschlange):
+* If the 'Play'-Button is green (so a workload is running) you can press stop (Delete al queries in the waiting queue):
 ![Workload läuft Dialog](https://user-images.githubusercontent.com/38442947/88636367-177fcc80-d0b9-11ea-9fcd-ed827d329e17.png)
 
-## Laufenden Workload bearbeiten
-* Feld für die Workloadeinstellungen drücken:
+## Change a running workload
+* Click the field for the workload settings:
 ![Feld für Workloadeinstellungen](https://user-images.githubusercontent.com/38442947/88635466-f8cd0600-d0b7-11ea-8884-4feac07ea336.png)
-* Die Anfragen, welche pro Sekunde an die Datenbank gesendet werden, können durch den Schieberegler oder die Texteingabe bearbeitet werden:
+* The SQL-Queries which are sent to the database per second can be changed by using the slider or text input. :
 ![Workload läuft Dialog](https://user-images.githubusercontent.com/38442947/88636367-177fcc80-d0b9-11ea-9fcd-ed827d329e17.png)
-* Bei aktiviertem Workload können durch einen Tabwechsel die Detaileinstellungen aufgerufen werden:
+* When the workload is activated, the detailed settings can be called up by switching tabs:
 ![Workload tabs](https://user-images.githubusercontent.com/38442947/88637436-709c3000-d0ba-11ea-8907-4b0efe6742a3.png)
-* In den Detaileinstellungen kann durch den Schieberegler oder die Texteingabe für jede Anfrage im Workload ein Geweicht festgelegt werden: 
+* In the detailed settings, a weight can be set for each request in the workload using the slider or text input: 
 ![Workload Detaileinstellungen](https://user-images.githubusercontent.com/38442947/88636750-9d9c1300-d0b9-11ea-97c5-22a2c9f71b58.png)
+**Be aware, if you started your workload with a high frequency it is possible that the queue with all the queries that the worker uses to send the request to the database is very large. The new distribution of the queries defined by the new workload setting will take action until all queries from the time before the change of the settings are processed by the worker. All queries a process in LIFO. If you want to let the new distribution take immediate effect you need to restart the workload.**
 
 ## Bearbeiten der angezeigten Metriken
 * Je nachdem welche Monitoringseite (Overview, Comparison und Workload Analysis) gerade geöffnet ist, kann diese durch drücken auf das Zahnrad bearbeitet werden:
