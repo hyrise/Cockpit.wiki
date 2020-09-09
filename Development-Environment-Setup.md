@@ -230,6 +230,9 @@ You can run all tests with:
 ```bash
 pipenv run pytest
 ```
+#### System tests 
+
+For a detailed explanation of how to run system tests please have a look at https://github.com/hyrise/Cockpit/wiki/System-Tests .
 
 ### Frontend 
 
