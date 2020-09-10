@@ -277,5 +277,4 @@ If you change something in the `setup.py` for example add a new console script p
 
 1. `pipenv --rm`
 2. `pipenv --three install`
-3. `pipenv update --clear`
-4. `pipenv sync --dev`
+3. `pipenv sync --dev`
