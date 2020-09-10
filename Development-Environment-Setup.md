@@ -278,3 +278,5 @@ If you change something in the `setup.py` for example add a new console script p
 1. `pipenv --rm`
 2. `pipenv --three install`
 3. `pipenv sync --dev`
+
+If you have problems with the hooks the problem can be that the hooks in GitHub actions have a different version than the hooks on your machine. You can for example check the version of the `black` with `black --version`, if the version is different to the version defined in `requirements-dev.txt` try to run `pipenv --rm`, `pipenv --three install` and then `pipenv sync --dev`.
