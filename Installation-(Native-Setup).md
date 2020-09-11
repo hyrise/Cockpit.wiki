@@ -1,3 +1,14 @@
+## Table of content
+
+* [Get the Cockpit Source Code](#Get-the-Cockpit-Source-Code)
+* [Running Cockpit on a different machine](#Running-Cockpit-on-a-different-machine)
+* [Install script](#Install-script)
+* [Install-manually](#Install-manually)
+* [Start-the-cockpit](#Start-the-cockpit)
+* [Uninstall Cockpit](#Uninstall-Cockpit)
+* [Hyrise](#Hyrise)
+
+
 ## Get the Cockpit Source Code
 
 1. Clone the repository: `git clone https://github.com/hyrise/Cockpit.git`
