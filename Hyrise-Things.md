@@ -16,7 +16,7 @@ First you need to install all dependencies and setup the makefiles:
 1. Let the install script handle Hyrise's dependencies: `./install_dependencies.sh`
 2. Create the build directory: mkdir cmake-build-release && cd cmake-build-release
 3. Generate Makefiles: `cmake ..`
-4. Build the Hyrise Executables:  make hyriseServer hyriseBenchmarkTPCH hyriseBenchmarkTPCDS hyriseBenchmarkJoinOrder hyriseBenchmarkTPCC hyriseConsole -j [#Threads]
+4. Build the Hyrise Executables:  `make hyriseServer hyriseBenchmarkTPCH hyriseBenchmarkTPCDS hyriseBenchmarkJoinOrder hyriseBenchmarkTPCC hyriseConsole -j [#Threads]`
 5. Leave the build directory: `cd ..`
 
 *If you have problems installing the hyrise try to reduce the number of threads.*
