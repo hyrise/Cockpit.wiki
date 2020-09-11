@@ -1,8 +1,3 @@
-You have two options to setup the development environment:
-
-1. Use the `install_dependencies_development` script
-2. Install everything that needed manually 
-
 ## Table of content
 
 * [Get the Cockpit Source Code](#Get-the-Cockpit-Source-Code)
@@ -11,6 +6,11 @@ You have two options to setup the development environment:
 * [Install manually](#Instal-manually)
 * [Using the development environment](#Using-the-development-environment)
 * [Quick Fix](#Quick-Fix)
+
+You have two options to set up the development environment:
+
+1. Use the `install_dependencies_development` script
+2. Install everything that needed manually 
 
 
 ## Get the Cockpit Source Code 
