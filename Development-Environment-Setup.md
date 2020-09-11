@@ -3,6 +3,16 @@ You have two options to setup the development environment:
 1. Use the `install_dependencies_development` script
 2. Install everything that needed manually 
 
+## Table of content
+
+* [Get the Cockpit Source Code](#Get-the-Cockpit-Source-Code)
+* [Get the Hyrise Database ready](#Get-the-Hyrise-Database-ready)
+* [Install script](#Install-script)
+* [Install manually](#Instal-manually)
+* [Using the development environment](#Using-the-development-environment)
+* [Quick Fix](#Quick-Fix)
+
+
 ## Get the Cockpit Source Code 
 
 1. Clone the repository: `git clone https://github.com/hyrise/Cockpit.git`
