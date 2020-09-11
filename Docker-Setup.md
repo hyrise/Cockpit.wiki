@@ -1,3 +1,19 @@
+## Table of content
+
+* [Install Docker](#Install-Docker)
+* [Get the Cockpit Source Code ](#Get-the-Cockpit-Source-Code)
+* [Basic Usage](#Basic-Usage)
+    * [Running Setup on the local machine](#Running-Setup-on-the-local-machine)
+    * [Running Setup on server or VM](#Running-Setup-on-server-or-VM)
+    * [Shutting down Setup](#Shutting-down-Setup)
+    * [Build the Hyrise image](#Build-the-Hyrise-image)
+    * [Add a Hyrise instance in the frontend](#Add-a-Hyrise-instance-in-the-frontend)
+    * [Run Hyrise container on a different machine](#Run-Hyrise-container-on-a-different-machine)
+    * [Access Hyrise via psql](#Access-Hyrise-via-psql)
+    * [Push Hyrise image to Docker HUB](#Push-hyrise-image-to-Docker-HUB)
+* [Quick fixes](#Quick-fixes)
+
+
 ## Install Docker 
 
 ### Ubuntu
@@ -107,9 +123,9 @@ and
 host: `hyrise_2`
 port: `5432`
 
-You need to use the container names, because docker containers can just communicate over their names. 
+You need to use the container names because docker containers can just communicate over their names. 
 
-### Run Hyrise container on different machine 
+### Run Hyrise container on a different machine 
 
 Say you want to run the cockpit (frontend, backend, influx) on machine A with the IP `123.123.123.123` and the Hyrise instances on machine B with the IP `444.444.444.444`. Then you need to run the following command on machine A:
 
@@ -151,7 +167,7 @@ If the Hyrise containers are running on a different machine for example with the
 (To access hyrise_2)  
 `psql -h 123.123.123.123 -p 6432`
 
-### Push hyrise image to Docker HUB 
+### Push Hyrise image to Docker HUB 
 
 If you have access to the hyrise Docker HUB you can update the hyrise image and push it to it. For that please set the architecture environment variable in the docker file (`hyrise/Dockerfile`) to  `ENV ARCHITECTURE core2`. Then you can build the new hyrise image by running: 
 
@@ -162,7 +178,7 @@ After that you can push it to docker hub:
 `docker image push hyrise/bp1920:hyrise`
 
 
-### Quick fixes 
+## Quick fixes 
 
 * If docker throws an error with the Hyrise containers, try to build it manually with: `docker image build --no-cache --tag hyrise/bp1920:hyrise ./hyrise`
 * If you have problems building the Hyrise image try to reduce the threads for make: for example, if the default four threads are too many and you want to change it to two adjust ENV `ENV THREADS 4` in the docker file (in `hyrise/Dockerfile`) to ` ENV THREADS 2`.
