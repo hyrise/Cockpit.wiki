@@ -50,7 +50,7 @@ You need to execute the following commands on the machine where the hyrise is ru
 6. Remove not needed tables from JOB `cd imdb_data && rm -r *.csv && rm -r *.csv.json && cd ..`
 7. Move binarie tables to final directory:
  ```
- mv /usr/local/tpch_cached_tables/sf-1.000000 /usr/local/hyrise/cached_tables/tpch_1 \
+ mv tpch_cached_tables/sf-1.000000 /usr/local/hyrise/cached_tables/tpch_1 \
  && mv tpch_cached_tables/sf-0.100000 /usr/local/hyrise/cached_tables/tpch_0_1 \
  && mv tpcds_cached_tables/sf-1 /usr/local/hyrise/cached_tables/tpcds_1 \
  && mv imdb_data /usr/local/hyrise/cached_tables/job_1
