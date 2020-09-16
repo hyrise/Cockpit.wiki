@@ -119,16 +119,6 @@ pipenv sync --dev
 # Please make sure you enable the pre-commit hooks:
 pipenv run pre-commit install
 ```
-
-##### [`pre-commit`](https://github.com/pre-commit/pre-commit) hooks
-
-If you want to run the pre-commit hooks manually without commiting, simply run:
-
-```bash
-pipenv run pre-commit
-```
-
-*The hooks will run on all files that you added via `git add`.*
 ### Frontend setup 
 
 The frontend part uses the Vue Composition API (https://composition-api.vuejs.org/), TypeScript (https://www.typescriptlang.org/) and Vuetify as Material Design Framework (https://vuetifyjs.com/de-DE/).
@@ -193,6 +183,8 @@ You can create a `.env` to set your own environment variables. For example you c
 If you want to run the pre-commit hooks manually without commiting, simply run:
 
 `pipenv run pre-commit`
+
+*The hooks will run on all files that you added via `git add`.*
 
 This will trigger all configured pre-commit hooks, most notably:
 
