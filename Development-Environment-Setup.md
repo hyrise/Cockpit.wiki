@@ -73,8 +73,7 @@ You can install all needed packages with the following commands:
 ```bash
 brew install python3.8 \
     && brew install libpq \
-    && brew install postgresql \ 
-    && brew install node
+    && brew install postgresql
 ```
 
 </details>
@@ -127,25 +126,38 @@ pipenv run pre-commit
 
 The frontend part uses the Vue Composition API (https://composition-api.vuejs.org/), TypeScript (https://www.typescriptlang.org/) and Vuetify as Material Design Framework (https://vuetifyjs.com/de-DE/).
 
+#### Instal npm
+
+To get the frontend running we first need to install npm: 
+
+<details>
+<summary>macOS</summary>
+
+```bash
+brew install node
+```
+
+</details>
+
+<details>
+<summary>Ubuntu</summary>
+
+```bash
+curl -sL https://deb.nodesource.com/setup_current.x | sudo -E bash -
+sudo apt-get install -y nodejs
+```
+
+</details>
+
 #### Initial Setup
 
 Before starting the server, you need to locally install all dependencies of the project by running:
 
 ```
-npm install
+cd hyrisecockpit/frontend && npm install && npm audit fix
 ```
 
 To connect to a running backend, you need to create a `.env` file in the frontend top level folder with your custom configuration. An example structure can be found in `.env.example`. To reset your config to the default connection or create a `.env` with the default values just run `npm run reset:config`.
-
-#### Development
-
-To start the server for development with hot-reloads, run:
-
-```
-npm run serve
-```
-
-
 
 ## Using the development environment  
 
@@ -222,6 +234,14 @@ pipenv run pytest
 For a detailed explanation of how to run system tests please have a look at https://github.com/hyrise/Cockpit/wiki/System-Tests .
 
 ### Frontend 
+
+#### Development Server
+
+To start the server for development with hot-reloads, run:
+
+```
+cd hyrisecockpit/frontend && npm run serve
+```
 
 #### Linting
 
