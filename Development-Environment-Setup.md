@@ -41,7 +41,7 @@ The install script will set up the development environment. Simply run:
 
 `./install_dependencies_development.sh `
 
-The script will install all packages (python, node) and set up a pipenv (https://github.com/pypa/pipenv).
+The script will install all packages (python, node), influxdb and set up a pipenv (https://github.com/pypa/pipenv).
 
 ## Install manually 
 
