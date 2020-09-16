@@ -40,19 +40,41 @@ The script will install all packages (python, node) and set up a pipenv (https:/
 
 First of all, you need to set up an influx database: 
 
-https://docs.influxdata.com/influxdb/v1.8/introduction/install/
+
+<details>
+<summary>macOS</summary>
+
+```bash
+brew install influxdb
+```
+
+</details>
+
+<details>
+<summary>Ubuntu</summary>
+
+```bash
+wget -qO- https://repos.influxdata.com/influxdb.key | sudo apt-key add -
+source /etc/lsb-release
+echo "deb https://repos.influxdata.com/${DISTRIB_ID,,} ${DISTRIB_CODENAME} stable" | sudo tee /etc/apt/sources.list.d/influxdb.list
+sudo apt-get update && sudo apt-get install -y influxdb
+sudo service influxdb start
+```
+
+</details>
 
 ### Backend setup
 
-You may need to install a different python version (`3.8.5`, e.g. using [`pyenv`](https://github.com/pyenv/pyenv#installation)).
-Installing pyenv can be done with the following commands:
-
+You can install all needed packages with the following commands:
 
 <details>
 <summary>macOS</summary>
 
 ```bash
-brew install pyenv
+brew install python3.8 \
+    && brew install libpq \
+    && brew install postgresql \ 
+    && brew install node
 ```
 
 </details>
@@ -61,69 +83,24 @@ brew install pyenv
 <summary>Ubuntu</summary>
 
 ```bash
-# Update package list
+# Install dependencies
 sudo apt-get update
-
-# Dependencies commonly missing, causing issues with pyenv
-sudo apt-get install -y python-pip make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl git
-
-# Pyenv install script
-curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
+sudo apt-get install -y \
+        python3.8 \
+        python3.8-dev \
+        python3.8-distutils \
+        python3-pip \
+        wget \
+        curl \
+        git 
 ```
-
-Put the following in your `.bashrc` (or `.zshrc`, etc.):
-
-```bash
-export PATH="/home/$USER/.pyenv/bin:$PATH"
-eval "$(pyenv init -)"
-eval "$(pyenv virtualenv-init -)"
-```
-
-Restart your shell:
-
-```bash
-exec "$SHELL"
-```
-
 </details>
 
-Subsequently, the required version of Python can be installed and set with:
+We are using pipenv as a developer environment. To install pipenv run the following commands:  
 
 ```bash
-# Install Python 3.8.5
-pyenv install 3.8.5
-
-# Set the local (directory) Python version to 3.8.5
-cd Cockpit
-pyenv local 3.8.5
-```
-Since there is a dependency for [`psycopg2`](http://initd.org/psycopg/docs/install.html), you may need to run the following commands:
-
-<details>
-<summary>macOS</summary>
-
-```bash
-brew install libpq postgresql
-```
-
-</details>
-
-<details>
-<summary>Ubuntu</summary>
-
-```bash
-sudo apt-get install libpq-dev
-```
-
-</details>
-
-Now, initialize and sync your virtual environment:
-
-```bash
-python -m pip install pipenv
-exec "$SHELL"
-pipenv --three --python=`python --version`
-pipenv sync
+python3.8 -m pip install pipenv \
+    && pipenv install --python 3.8 \
 ```
 
 #### Developer setup
