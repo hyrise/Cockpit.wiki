@@ -5,6 +5,17 @@
 * [Install script](#Install-script)
 * [Install manually](#Instal-manually)
 * [Using the development environment](#Using-the-development-environment)
+    * [Backend](#Backend)
+        * [Pipenv](#Pipenv)
+        * [Access virtual environment](#Access-virtual-environment)
+        * [Environment variables](#Environment-variables)
+        * [Hooks](#Hooks)
+        * [Tests](#Tests)
+        * [System tests](#System-tests)
+    * [Frontend](#Frontend)
+        * [Development Server](#Development-Server)
+        * [Linting](#Linting)
+        * [Testing](#Testing)
 * [Quick Fix](#Quick-Fix)
 
 You have two options to set up the development environment:
