@@ -10,7 +10,8 @@
     * [Add a Hyrise instance in the frontend](#Add-a-Hyrise-instance-in-the-frontend)
     * [Run Hyrise container on a different machine](#Run-Hyrise-container-on-a-different-machine)
     * [Access Hyrise via psql](#Access-Hyrise-via-psql)
-    * [Push Hyrise image to Docker HUB](#Push-hyrise-image-to-Docker-HUB)
+* [Update Container]#(Update-Container)
+* [Push Hyrise image to Docker HUB](#Push-hyrise-image-to-Docker-HUB)
 * [Quick fixes](#Quick-fixes)
 
 
@@ -167,7 +168,18 @@ If the Hyrise containers are running on a different machine for example with the
 (To access hyrise_2)  
 `psql -h 123.123.123.123 -p 6432`
 
-### Push Hyrise image to Docker HUB 
+## Update Container
+
+If you source code changes (for example via a pull) you need to rebuild the `frontend` and `backend` images. For that please run:  
+
+`docker-compose build --no-cache backend frontend`
+
+After that, you can start the container with:  
+
+`docker-compose up` 
+
+
+## Push Hyrise image to Docker HUB 
 
 If you have access to the hyrise Docker HUB you can update the hyrise image and push it to it. For that please set the architecture environment variable in the docker file (`hyrise/Dockerfile`) to  `ENV ARCHITECTURE core2`. Then you can build the new hyrise image by running: 
 
@@ -176,7 +188,6 @@ If you have access to the hyrise Docker HUB you can update the hyrise image and 
 After that you can push it to docker hub:
 
 `docker image push hyrise/bp1920:hyrise`
-
 
 ## Quick fixes 
 
