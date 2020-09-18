@@ -10,6 +10,7 @@
     * [Add a Hyrise instance in the frontend](#Add-a-Hyrise-instance-in-the-frontend)
     * [Run Hyrise container on a different machine](#Run-Hyrise-container-on-a-different-machine)
     * [Access Hyrise via psql](#Access-Hyrise-via-psql) 
+* [Update Container](#Update-Container)
 * [Push Hyrise image to Docker HUB](#Push-hyrise-image-to-Docker-HUB)
 * [Quick fixes](#Quick-fixes)
 
