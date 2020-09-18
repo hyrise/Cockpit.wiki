@@ -9,8 +9,7 @@
     * [Build the Hyrise image](#Build-the-Hyrise-image)
     * [Add a Hyrise instance in the frontend](#Add-a-Hyrise-instance-in-the-frontend)
     * [Run Hyrise container on a different machine](#Run-Hyrise-container-on-a-different-machine)
-    * [Access Hyrise via psql](#Access-Hyrise-via-psql)
-* [Update Container]#(Update-Container)
+    * [Access Hyrise via psql](#Access-Hyrise-via-psql) 
 * [Push Hyrise image to Docker HUB](#Push-hyrise-image-to-Docker-HUB)
 * [Quick fixes](#Quick-fixes)
 
@@ -168,7 +167,7 @@ If the Hyrise containers are running on a different machine for example with the
 (To access hyrise_2)  
 `psql -h 123.123.123.123 -p 6432`
 
-## Update Container
+## Update Container 
 
 If you source code changes (for example via a pull) you need to rebuild the `frontend` and `backend` images. For that please run:  
 
