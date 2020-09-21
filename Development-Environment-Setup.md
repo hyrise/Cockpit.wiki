@@ -209,7 +209,9 @@ After that, you need to rebuild the requirements files.
 
 If a package was installed by another PR and this PR is now merged, please make sure to update your packages. For that please run:  
 
-`pipenv sync --dev`
+`pipenv sync --dev`  
+
+*If you are switching to a PR where new packages were installed (for example they are not installed in dev and you switch to branch blabla) you need to run `pipenv sync --dev` every time you switch to blabla or back to dev*
 
 #### Hooks 
 
