@@ -9,6 +9,8 @@
         * [Pipenv](#Pipenv)
         * [Access virtual environment](#Access-virtual-environment)
         * [Environment variables](#Environment-variables)
+        * [Install packages](#Install-packages)
+        * [Update packages](#Update-packages)
         * [Hooks](#Hooks)
         * [Tests](#Tests)
         * [System tests](#System-tests)
@@ -177,6 +179,37 @@ You ca access the virtual environment created by `pipenv` via the command `pipen
 #### Environment variables
 
 You can create a `.env` to set your own environment variables. For example you could change the Port of the backend. You can have a look at the `.env.example`. To see the default values have a look at `hyrisecockpit.settings.py`
+
+#### Install packages
+
+You can install a python package via `pipenv install`. Let's say you want to install `psycopg2`. Simply run:
+
+`pipenv install psycopg2`  
+
+After that you need to rebuild the requirements files:  
+
+```
+pipenv run pipenv_to_requirements -o requirements.txt -f \
+    && pipenv run pipenv_to_requirements -d requirements-dev.txt -f
+```
+
+If you want to install a package for development, let's say `HalloWorld` please run: 
+
+`pipenv install --dev HalloWorld`  
+
+After that, you need to rebuild the requirements files.
+
+If you want to install a hook, please set a fixed version. For example, if you want to install `mypy` please run:  
+
+`pipenv install --dev mypy==0.782`  
+
+After that, you need to rebuild the requirements files.
+
+#### Update Packages
+
+If a package was installed by another PR and this PR is now merged, please make sure to update your packages. For that please run:  
+
+`pipenv sync --dev`
 
 #### Hooks 
 
