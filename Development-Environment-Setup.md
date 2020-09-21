@@ -223,7 +223,6 @@ If you want to run the pre-commit hooks manually without commiting, simply run:
 
 This will trigger all configured pre-commit hooks, most notably:
 
-- Python utility [`isort`](https://github.com/timothycrosley/isort), to sort imports alphabetically, and automatically separated into sections.
 - Python code formatter [`black`](https://github.com/psf/black).
   Blackened code looks the same regardless of the project you're reading.
   Formatting becomes transparent after a while and you can focus on the content instead.
