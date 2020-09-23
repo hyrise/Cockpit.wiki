@@ -1,0 +1,1 @@
+* Offer opportunity to show PQPs in Workload Analysis for expensive queries.
