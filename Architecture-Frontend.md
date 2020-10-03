@@ -1,0 +1,42 @@
+## Main Idea
+
+The frontend uses Vue (https://vuejs.org/) as a javascript framework. 
+In the code you will wind four types of main components:
+
+* vue-components: These are vue files and are describing the components you are seeing in the graphical user interface when running the cockpit. 
+* Controller: These components are saving the state. For example which databases are selected. 
+* Services: These components are interacting directly with the backend.
+* Mata: Are helper components that are providing helper functions. 
+
+The frontend is using the self-defined controllers instead of a state management library like for example Vuex. Moreover the frontend is using a separate Vue Instance as an event bus. The components can listen or trigger an Event on this Bus. 
+
+## Architecture 
+
+### Basic libraries
+
+Before having a look in the code you should have basic knowledge in Javascript, CSS, and HTML. Some good resources are: 
+
+* Javascript: https://eloquentjavascript.net/
+* HTML: https://developer.mozilla.org/en-US/docs/Learn/HTML
+* CSS: https://developer.mozilla.org/en-US/docs/Learn/CSS
+
+The frontend uses the following main libraries:
+
+* vue: Javascript framework (https://vuejs.org/)
+* vuetify: UI Library (https://vuetifyjs.com/en/)
+* vue-router: router (https://router.vuejs.org/)
+* cypress: testing framework (https://www.cypress.io/)
+
+### Component Architecture 
+
+In the following section, you will find some UML class diagrams describing the implementation of some parts of the frontend.
+
+#### Plugins
+
+#### Databases
+
+#### SelectionList
+
+#### WorkloadGeneration
+
+#### InstanceComparison  
