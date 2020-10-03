@@ -47,6 +47,10 @@ In the following section, you will find some UML class diagrams describing the i
 
 #### SelectionList
 
+![database_selection](images/database_selection.png)
+
+![SelectionList](images/SelectionList.png)
+
 
 #### WorkloadGeneration
 
