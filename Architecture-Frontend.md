@@ -33,10 +33,29 @@ In the following section, you will find some UML class diagrams describing the i
 
 #### Plugins
 
+![plugin_screen](images/plugin_screen.png)
+
+![Plugins](images/Plugins.png)
+
 #### Databases
+
+![database_screen_0](images/database_screen_0.png)
+
+![database_screen_1](images/database_screen_1.png)
+
+![Databases](images/Databases.png)
 
 #### SelectionList
 
+
 #### WorkloadGeneration
 
+![workload_generation](images/workload_generation.png)
+
+![WorkloadGeneration](images/WorkloadGeneration.png)
+
 #### InstanceComparison  
+
+![instance_comparrison_screen](images/instance_comparrison_screen.png)
+
+![InstanceComparison](images/InstanceComparison.png)
