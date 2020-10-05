@@ -85,6 +85,8 @@ In the following section, you will find some UML class diagrams describing the i
 
 ![instance_comparrison_screen](images/instance_comparrison_screen.png)
 
+##### UML
+
 ![InstanceComparison](images/InstanceComparison.png)
 
 (14) Get relevant metric attributes from `MetricController` . SetIntervall() will update these values inside the controller.  
