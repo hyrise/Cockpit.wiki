@@ -33,7 +33,7 @@ In the following section, you will find some UML class diagrams describing the i
 
 #### Plugins
 
-![plugin_screen](images/plugin_screen.png)
+![plugin_screen](images/plugin_screen.png){:height="50%" width="50%"}
 
 ![Plugins](images/Plugins.png)
 
