@@ -73,6 +73,8 @@ In the following section, you will find some UML class diagrams describing the i
 
 <img src="images/database_selection.png" height="50%" width="50%"/>
 
+##### UML
+
 ![SelectionList](images/SelectionList.png)
 
 (12) If the range is selected it sets it directly in the Controller. That's all. The Graphs seem to use the range directly from the controller. 
@@ -84,3 +86,6 @@ In the following section, you will find some UML class diagrams describing the i
 ![instance_comparrison_screen](images/instance_comparrison_screen.png)
 
 ![InstanceComparison](images/InstanceComparison.png)
+
+(14) Get relevant metric attributes from `MetricController` . SetIntervall() will update these values inside the controller.  
+(15) (In Overview if database is deselected/ selected) The data (for example throughput) is coming from `metricController` -> `meta components` -> `Throughput` -> `Linechart` (props: data). The chart watches the databaseUpdated attribute inside the `databaseController`. If it is true it updates the plot witch the data from the `MetricsController`. It accesses the selected range from the `RangeController` to get the right layout.  
