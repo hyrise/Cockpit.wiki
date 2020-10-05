@@ -1,6 +1,6 @@
 ## Backend
 
-There are two kinds of environments in which the system tests for the backend can be executed. One runs the system tests on the backend running in docker and the other one on the backend running natively. The system test executed in both environments is the same. Just the start-up phase and the teardown phase is different. 
+There are two kinds of environments in which the system tests for the backend can be executed. One runs the system tests on the backend running in docker and the other one on the backend running natively. The system tests executed in both environments is the same. Just the start-up phase and the teardown phase is different. 
 
 ### Docker enviroment
 
