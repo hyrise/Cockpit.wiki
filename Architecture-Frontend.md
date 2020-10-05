@@ -54,6 +54,21 @@ In the following section, you will find some UML class diagrams describing the i
 (4) If for example a database is added the Service will emit that a database is added to the event bus (`ADD_DATABASE`). The `DatabaseController` will listen for this event. The `Eventbus` will manipulate the Controller (attributes) if an event occurs.  
 (5) Use to get the new database information from the service (For example if the eventBus has a DATABASE_ADDED event)
 
+#### WorkloadGeneration
+
+<img src="images/workload_generation.png" height="50%" width="50%"/>
+
+##### UML
+
+![WorkloadGeneration](images/WorkloadGeneration.png)
+
+(6) Changes Workload Indicator in `AppDrawer` and sets attributes worker running.  
+(7) `WorkloadGenerator` updates Workload information. For example which workload is loaded.  
+(8) A workload is defined and communicated with a string like: `TPCH SF 1`.  
+(9) No `WorkloadController` exists.  
+(10) If we select a workload ([x] TPCH ...) the `WorkloadGenerator` tells the `WorkloadService` to start the generation with an empty weight dict. The dict is defining the weights (for example {"query 1": 88}). Then `getWorkload` from the Service gets called to get the default weights from the backend. The default weights are then used by the `QueryWeights` Component to display the sliders and change the weights. The `QueryWeights` Component then emit a *change weight event* if the weights are changed by the user (sliders).  
+(11) The sliders all have an index. It is used to identify the method to change. A workload gets an index as well. These indexes of the slider a workloads describe the frequency change of the workload generation.  
+
 #### SelectionList
 
 <img src="images/database_selection.png" height="50%" width="50%"/>
@@ -63,12 +78,6 @@ In the following section, you will find some UML class diagrams describing the i
 (12) If the range is selected it sets it directly in the Controller. That's all. The Graphs seem to use the range directly from the controller. 
 (13) The following is happening when `ResetTimeRange` is called: emitStaticRangeChangedEvent is called -> emitStaticRangeChange in mete/Event is called -> Inside this call Bus.$emit("STATIC_RANGE_CHANGED") is called -> The event is catched by the SelectionController -> the SelectionController sets the range values.  
 
-
-#### WorkloadGeneration
-
-![workload_generation](images/workload_generation.png)
-
-![WorkloadGeneration](images/WorkloadGeneration.png)
 
 #### InstanceComparison  
 
