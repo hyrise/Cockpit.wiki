@@ -43,8 +43,7 @@ In the following section, you will find some UML class diagrams describing the i
 
 #### Databases
 
-<img src="images/database_screen_0.png" height="50%" width="50%"/>
-<img src="images/database_screen_1.png" height="50%" width="50%"/>
+<img src="images/database_screen_0.png" height="25%" width="25%"/><img src="images/database_screen_1.png" height="25%" width="25%"/>
 
 ##### UML
 
