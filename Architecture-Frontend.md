@@ -43,11 +43,17 @@ In the following section, you will find some UML class diagrams describing the i
 
 #### Databases
 
-<img src="images/database_screen_0.png" height="50%" width="50%"/> <img src="images/database_screen_1.png" height="50%" width="50%"/>
+<img src="images/database_screen_0.png" height="50%" width="50%"/>
+<img src="images/database_screen_1.png" height="50%" width="50%"/>
 
 ##### UML
 
 ![Databases](images/Databases.png)
+
+(2) Sends a stop event before adding a database to `AppDrawer`. `AppDrawer` will change the workload indicator.  
+(3) Call to stop worker if a database is added.  
+(4) If for example a database is added the Service will emit that a database is added to the event bus (`ADD_DATABASE`). The `DatabaseController` will listen for this event. The `Eventbus` will manipulate the Controller (attributes) if an event occurs.  
+(5) Use to get the new database information from the service (For example if the eventBus has a DATABASE_ADDED event)
 
 #### SelectionList
 
