@@ -35,13 +35,18 @@ In the following section, you will find some UML class diagrams describing the i
 
 <img src="images/plugin_screen.png" height="50%" width="50%"/>
 
+##### UML
+
 ![Plugins](images/Plugins.png)
+
+(1) The plugin log text is updated every second inside the `pluginController`.
 
 #### Databases
 
-![database_screen_0](images/database_screen_0.png)
+<img src="images/database_screen_0.png" height="50%" width="50%"/>
+<img src="images/database_screen_1.png" height="50%" width="50%"/>
 
-![database_screen_1](images/database_screen_1.png)
+##### UML
 
 ![Databases](images/Databases.png)
 
