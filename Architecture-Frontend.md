@@ -77,7 +77,7 @@ In the following section, you will find some UML class diagrams describing the i
 
 ![SelectionList](images/SelectionList.png)
 
-(12) If the range is selected it sets it directly in the Controller. That's all. The Graphs seem to use the range directly from the controller. 
+(12) If the range is selected it sets it directly in the Controller. That's all. The Graphs seem to use the range directly from the controller.   
 (13) The following is happening when `ResetTimeRange` is called: emitStaticRangeChangedEvent is called -> emitStaticRangeChange in mete/Event is called -> Inside this call Bus.$emit("STATIC_RANGE_CHANGED") is called -> The event is catched by the SelectionController -> the SelectionController sets the range values.  
 
 
