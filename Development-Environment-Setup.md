@@ -307,7 +307,7 @@ npm install
 npm start
 ```
 
-The server runs at `http://127.0.0.1:3000/` per default. To connect to this server in your frontend app, replace the backendUrl in the top level `config.ts`. To run all tests against this server execute `npm run test:e2e:stubless` or `test:e2e:headless:stubless`.
+The server runs at `http://127.0.0.1:3000/` per default. To connect to this server in your frontend app, replace the backendUrl in the top level `config.ts`. To run all tests against this server execute `npm run test:e2e:stubless` or `test:e2e:headless:stubless`. If you have some problems try to run `npm run start:dev:ci & npm run test:e2e:headless:stubless` to execute all tests, or `npm run start:dev:ci & npm run test:e2e:spec:headless "tests/e2e/specs/workloadGeneration/workloadGeneration.spec.ts"` to execute a specific test (in this case workloadGeneration.spec.ts). 
 
 ## Quick Fix
 
