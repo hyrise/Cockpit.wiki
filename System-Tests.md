@@ -52,3 +52,8 @@ The system test is creating log files from the output of the backend. There are 
 
 * cockpit_stderr.txt
 * cockpit_stdout.txt
+
+## Frontend 
+
+For the frontend end, 2 end tests exist. In these tests, the backend is mocked. To execute the tests navigate to the frontend code `cd hyrisecockpit/frontend`. Make sure all npm packages are installed (`npm install`). 
+You can run all tests with `npm run test:e2e`. To disable UI and execute all tests in headless mode, run: `npm run test:e2e:headless`.
