@@ -23,9 +23,9 @@ If you want to install the Cockpit at a different machine you need to add a `.en
 3. Edit the .env the following way:
 
 ```
-VUE_APP_BACKEND_HOST="123.123.123.123"
-VUE_APP_BACKEND_LISTENING="0.0.0.0"
-VUE_APP_BACKEND_PORT="8000" 
+VUE_APP_BACKEND_HOST=123.123.123.123
+VUE_APP_BACKEND_LISTENING=0.0.0.0
+VUE_APP_BACKEND_PORT=8000
 ```
 
 ## Install script 
