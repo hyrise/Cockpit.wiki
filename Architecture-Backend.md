@@ -1,6 +1,6 @@
 ## Main Idea
 
-![](images/Basic-Architecture.pdf)
+![Basic-Architecture](images/Basic-Architecture.pdf)
 
 The backend consists of multiple components:
 
