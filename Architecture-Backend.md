@@ -2,7 +2,7 @@
 
 ![Basic-Architecture](images/Basic-Architecture.pdf)
 
-[download image](https://github.com/hyrise/Cockpit/wiki/images/Basic-Architecture.pdf)
+[Download image](https://github.com/hyrise/Cockpit/wiki/images/Basic-Architecture.pdf)
 
 The backend consists of multiple components:
 
@@ -63,7 +63,18 @@ The main libraries used are:
 
 ### Manager and database objects
 
-TODO
+The Database manager manages the database objects. Every database object represents a Hyrise instance and only this object communicates with it. If the manager gets a request from the Flask application, for example, to activate a plugin, it delegates this request to the right database object. The database object itself then sends a request to the Hyrise database.
+
+### Worker logic 
+
+The workers are the central part to run a workload on the Hyrise databases. There are two kinds of worker: 
+
+* queue_worker
+* task_worker
+
+Every database object has one *worker pool* consisting of one queue worker and *n* task workers. Every worker runs in its own Process. Since the python interpreter can only execute one Thread per time, it relies on Processes for parallel code execution (https://stackoverflow.com/questions/3044580/multiprocessing-vs-threading-python). The queue worker subscribes to the Zeromq socket of the *workload generator* (publisher). If it gets some tasks (list of SQL queries) from the publisher it places them in a thread save *multiprocessing queue* (https://docs.python.org/3.8/library/multiprocessing.html). The task workers are then extracting a query from the multiprocessing queue and executing it. The task worker is then saving the latency of the queries every second to the influxDb.
+
+### Connection factories 
 
 ### Background Jobs 
 
@@ -78,10 +89,6 @@ Every database object needs to communicate with its Hyrise instance. To get meta
 TODO
 
 ### Crossplatform support 
-
-TODO
-
-### Worker logic 
 
 TODO
 
