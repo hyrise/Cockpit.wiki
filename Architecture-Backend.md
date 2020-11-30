@@ -61,6 +61,7 @@ The main libraries used are:
 
 ### Manager and database objects
 
+TODO
 
 ### Background Jobs 
 
@@ -72,8 +73,16 @@ Every database object needs to communicate with its Hyrise instance. To get meta
 
 ### Interprocess communication
 
+TODO
+
 ### Crossplatform support 
+
+TODO
 
 ### Worker logic 
 
+TODO
+
 ### Drivers 
+
+TODO
