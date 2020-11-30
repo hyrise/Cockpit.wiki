@@ -58,6 +58,10 @@ The main libraries used are:
 * flask restx (https://flask-restx.readthedocs.io/en/latest/)
 * flask_accepts (amongst other things for creating documentation from schemas) (https://github.com/apryor6/flask_accepts) 
 
+
+### Manager and database objects
+
+
 ### Background Jobs 
 
 Every database object needs to communicate with its Hyrise instance. To get meta information and to change the state of the Hyrise (for example load tables). The communication logic is defined by jobs (`hyrisecockpit/database_manager/job/`). We have three kinds of job handlers that are executing these jobs: 
@@ -66,6 +70,10 @@ Every database object needs to communicate with its Hyrise instance. To get meta
 *  jobs that will be done asynchronously (for example: loading the tables) are handled by the `asynchronously_job_handler`
 * jobs that are done synchronously (for example: sending a SQL query over the SQL endpoint) are handled by the `synchronous_job_handler` 
 
+### Interprocess communication
 
+### Crossplatform support 
 
+### Worker logic 
 
+### Drivers 
