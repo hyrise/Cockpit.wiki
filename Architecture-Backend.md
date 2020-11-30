@@ -2,6 +2,8 @@
 
 ![Basic-Architecture](images/Basic-Architecture.pdf)
 
+[download image](https://github.com/hyrise/Cockpit/wiki/images/Basic-Architecture.pdf)
+
 The backend consists of multiple components:
 
 1. Flask
