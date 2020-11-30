@@ -1,6 +1,6 @@
 ## Main Idea
 
-<img src="images/Basic-Architecture.pdf" height="50%" width="50%"/>
+<img src="images/Basic-Architecture.pdf"/>
 
 The backend consists of multiple components:
 
