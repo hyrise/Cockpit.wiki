@@ -2,7 +2,7 @@
 
 ![Basic-Architecture](images/Basic-Architecture.pdf)
 
-[Download image](https://github.com/hyrise/Cockpit/wiki/images/Basic-Architecture.pdf)
+[Download Architecture image](https://github.com/hyrise/Cockpit/wiki/images/Basic-Architecture.pdf)
 
 The backend consists of multiple components:
 
