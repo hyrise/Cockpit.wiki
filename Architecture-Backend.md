@@ -72,7 +72,7 @@ The workers are the central part to run a workload on the Hyrise databases. Ther
 * queue_worker
 * task_worker
 
-Every database object has one *worker pool* consisting of one queue worker and *n* task workers. Every worker runs in its own Process. Since the python interpreter can only execute one Thread per time, it relies on Processes for parallel code execution (https://stackoverflow.com/questions/3044580/multiprocessing-vs-threading-python). The queue worker subscribes to the Zeromq socket of the *workload generator* (publisher). If it gets some tasks (list of SQL queries) from the publisher it places them in a thread save *multiprocessing queue* (https://docs.python.org/3.8/library/multiprocessing.html). The task workers are then extracting a query from the multiprocessing queue and executing it. The task worker is then saving the latency of the queries every second to the influxDb.
+Every database object has one *worker pool* consisting of one queue worker and *n* task workers. Every worker runs in its own Process. Since the python interpreter can only execute one Thread per time, it relies on Processes for parallel code execution (https://stackoverflow.com/questions/3044580/multiprocessing-vs-threading-python). The queue worker subscribes to the Zeromq socket of the *workload generator* (publisher). If it gets some tasks (list of SQL queries) from the publisher it places them in a thread save *multiprocessing queue* (https://docs.python.org/3.8/library/multiprocessing.html). The task workers are then extracting a query from the multiprocessing queue and executing it. The task worker is then saving the latency of the queries every second to the influxDB.
 
 ### Connection factories 
 
