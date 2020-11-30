@@ -1,0 +1,58 @@
+## Main Idea
+
+
+The backend consists of multiple components:
+
+1. Flask
+2. Workload Generator
+3. Database Manager
+4. InfluxDB
+
+All these components are running in separate Processes and are communicating via interprocess communication with each other. The *workload generator* implements the logic for creating a configurable number of queries per second from a predefined query set. By default, all queries of a workload are chosen with the same probability. Afterward, the workload generator passes the queries to the database objects (managed by the *database manager*), which maintain query queues (implemented with Python’s multiprocessing library) and handle the actual query sending with psycopg2. We utilize
+ZeroMQ’s publisher-subscriber pattern for efficient inter-process communication. 
+Flask handles the communication between the backend and frontend. Furthermore, the time-series database InfluxDB is used to store the relevant metrics permanently.
+
+## Architecture
+
+### Used libraries
+
+Before having a look at the code you should have basic knowledge in python. The backend uses the following important libraries:
+
+* zeromq: https://zguide.zeromq.org/docs/chapter1/ (chapter 1 to 3)
+* psycopg: https://www.psycopg.org/
+* flask: https://flask.palletsprojects.com/en/1.1.x/
+* flask Restx: https://flask-restx.readthedocs.io/en/latest/
+* marshmallow: https://marshmallow.readthedocs.io/en/stable/
+* flask_accepts: https://github.com/apryor6/flask_accepts
+* Python and InfluxDB: https://www.influxdata.com/blog/getting-started-python-influxdb/
+
+### Flask 
+
+The flask component uses for every namespace (for example /metrics) the following files: 
+
+* **controller.py** : The controller is responsible for coordinating Flask routes, services, and schemas.
+On top, the controller is also responsible to provide the documentation for Swagger.
+To provide the documentation for swagger the controller uses the flask_accepts library
+in connection with schemas (also used to serialize and deserialize objects) from marshmallow.
+The controller uses also models (The model is where the entity itself is defined
+in a Python representation)for type safety. All the requests are delegated to the service.
+* **model.py**: A model is used for type safety and to represent an entity itself as
+a Python representation (object). If we for example getting a response
+from the database manager or influxdb we convert this response, which
+is often a JSON, to a Python object. These objects are defined by
+the models. These objects are often composed of other objects.
+* **schema.py**: A schema is responsible for the serialization/deserialization of a given entity.
+An entity can be a response from the influxdb or the database manager. This response can
+then be deserialized (load) into a python entity (model). On the other hand a python entity (model)
+can be serialized (dump) to a JSON-encoded string.
+For the deserialization, the post_load decorator is used.
+For the schemas, we are using the marshmallow library.
+The schemas are also used by the controller for documentation.
+* **service.py** : The service is responsible for interacting with the entity. This includes
+fetching data from the influx or database manager. The data is then if needed
+deserialized into a Python entity (model) by using the corresponding schemas.
+
+The main libraries used are: 
+* marshmallow (for schemas) (https://marshmallow.readthedocs.io/en/stable/quickstart.html)
+* flask restx (https://flask-restx.readthedocs.io/en/latest/)
+* flask_accepts (amongst other things for creating documentation from schemas) (https://github.com/apryor6/flask_accepts) 
