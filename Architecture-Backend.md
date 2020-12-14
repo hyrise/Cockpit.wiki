@@ -72,12 +72,11 @@ The workers are the central part to run a workload on the Hyrise databases. Ther
 * queue_worker
 * task_worker
 
-Every database object has one *worker pool* consisting of one queue worker and *n* task workers. Every worker runs in its own Process. Since the python interpreter can only execute one Thread per time, it relies on Processes for parallel code execution (https://stackoverflow.com/questions/3044580/multiprocessing-vs-threading-python). The queue worker subscribes to the Zeromq socket of the *workload generator* (publisher). If it gets some tasks (list of SQL queries) from the publisher it places them in a thread save *multiprocessing queue* (https://docs.python.org/3.8/library/multiprocessing.html). The task workers are then extracting a query from the multiprocessing queue and executing it. The task worker is then saving the latency of the queries every second to the influxDB.
+Every database object has one *worker pool* consisting of one queue worker and *n* task workers. Every worker runs in its own Process. Since the python interpreter can only execute one Thread per time, it relies on Processes for parallel code execution (https://stackoverflow.com/questions/3044580/multiprocessing-vs-threading-python). The queue worker subscribes to the Zeromq socket of the *workload generator* (publisher). If it gets some tasks (list of SQL queries) from the publisher it places them in a thread save *multiprocessing queue* (https://docs.python.org/3.8/library/multiprocessing.html). The task workers are then extracting a query from the multiprocessing queue and executing it. The task worker is then saving the latency of the queries every second to the influx DB.
 
 ### Connection factories
 
-TODO
- 
+For all connections to the influx DB and the Hyries database, the cockpit is using self-defined cursor objects `hyrisecockpit/database_manager/cursor.py`. These are just wrappers around *psycopg2* and *InfluxDBClient* objects. `cursor.py` also provides factories for these cursors. The database object `database.py` initializes a `ConnectionFactory` (for the Hyrise database) and a `StorageConnectionFactory` for the influx DB. All *jobs* can then use these factories to create a cursor when they need one. All connection information is saved in the factory object from the database object (database.py).
 
 ### Background Jobs 
 
