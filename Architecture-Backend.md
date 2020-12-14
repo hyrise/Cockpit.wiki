@@ -94,7 +94,9 @@ The `workload generator` and the `workers` are communicating with the PUB/SUB pa
 
 ### Crossplatform support 
 
-TODO
+To support the Cockpit on MacOSX, the use of an adjusted multiprocessing queue (https://docs.python.org/3.8/library/multiprocessing.html) is needed. On Mac, the queue does not support the `qzise` property. For that, a wrapper is implemented in `hyrisecockpit/cross_platform_support/multiprocessing_support.py`. All modules that need a multiprocess queue need to import it from this module.
+
+Besides the multiprocess queue, on Mac the default implementation of a MagicMock is not threadsafe. In all tests that are testing the multithreaded behavior of the cockpit, an import of `hyrisecockpit/cross_platform_support/testing_support.py` is needed. 
 
 ### Drivers 
 
