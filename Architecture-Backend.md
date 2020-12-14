@@ -72,7 +72,7 @@ The workers are the central part to run a workload on the Hyrise databases. Ther
 * queue_worker
 * task_worker
 
-Every database object has one *worker pool* consisting of one queue worker and *n* task workers. Every worker runs in its own Process. Since the python interpreter can only execute one Thread per time, it relies on Processes for parallel code execution (https://stackoverflow.com/questions/3044580/multiprocessing-vs-threading-python). The queue worker subscribes to the Zeromq socket of the *workload generator* (publisher). If it gets some tasks (list of SQL queries) from the publisher it places them in a thread save *multiprocessing queue* (https://docs.python.org/3.8/library/multiprocessing.html). The task workers are then extracting a query from the multiprocessing queue and executing it. The task worker is then saving the latency of the queries every second to the influx DB.
+Every database object has one *worker pool* consisting of one queue worker and *n* task workers. Every worker runs in its own Process. Since the python interpreter can only execute one Thread per time, it relies on Processes for parallel code execution (https://stackoverflow.com/questions/3044580/multiprocessing-vs-threading-python). The queue worker subscribes to the Zeromq socket of the *workload generator* (publisher) (https://zguide.zeromq.org/docs/chapter2/#Multipart-Messages). If it gets some tasks (list of SQL queries) from the publisher it places them in a thread save *multiprocessing queue* (https://docs.python.org/3.8/library/multiprocessing.html). The task workers are then extracting a query from the multiprocessing queue and executing it. The task worker is then saving the latency of the queries every second to the influx DB.
 
 ### Connection factories
 
@@ -88,7 +88,9 @@ Every database object needs to communicate with its Hyrise instance. To get meta
 
 ### Interprocess communication
 
-TODO
+The `Flask app` is communicating with the `database manager` and the `workload generator` via a simple REQ/REP pattern (https://zguide.zeromq.org/docs/chapter1/#Ask-and-Ye-Shall-Receive). Since the `Flask app` runs multi-threaded, every thread needs to create its own socket connection. For that, it can use the *connection manager* (`hyrisecockpit/api/connection_manager.py`). The `flask app` only fulfills the role of the *client* in the communication. The `workload generator` and the `database manager` are fulfilling the role of the *server*. For that, they are instantiating a server object (`hyrisecockpit/server.py`). It is just a wrapper around a zeromq server. The `workload generator` and `database manager` are initializing the server with a dictionary that maps to the handle function defined in the `workload generator` (`hyrisecockpit/workload_generator/generator.py`) and on for the `database manager` in (`hyrisecockpit/database_manager/manager.py`). The request for the server needs to map a key in the dictionary. The value of this key is a reference to a function that will handle this request.
+
+The `workload generator` and the `workers` are communicating with the PUB/SUB pattern (https://zguide.zeromq.org/docs/chapter2/#Multipart-Messages). For that, the `workload generator` initializes a publisher zeromq socket (`hyrisecockpit/workload_generator/generator.py`). The worker then simply subscribes to this socket.
 
 ### Crossplatform support 
 
