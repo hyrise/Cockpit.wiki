@@ -105,3 +105,6 @@ You can find all the needed information in the *Implementing a Driver* section h
 ### Influx DB
 
 TODO
+
+(time range (flask))
+(continuous queries)
